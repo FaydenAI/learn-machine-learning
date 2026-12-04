@@ -1,0 +1,18 @@
+[project]
+name = "ml-first-model"
+version = "1.0.0"
+description = "Will this client miss next month's payment? A model for a table, from the CSV to a saved, tested model and its card."
+requires-python = ">=3.12"
+dependencies = [
+    "fairlearn>=0.15.0",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.9.1",
+    "shap>=0.54.1",
+]
+
+[dependency-groups]
+dev = ["pytest>=9.2.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

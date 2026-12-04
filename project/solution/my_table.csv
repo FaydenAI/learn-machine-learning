@@ -1,0 +1,1001 @@
+status,duration,credit_history,purpose,amount,savings,employment_duration,installment_rate,personal_status_sex,other_debtors,present_residence,property,age,other_installment_plans,housing,number_credits,job,people_liable,telephone,foreign_worker,credit_risk,age_band
+no checking account,18,all paid at this bank,used car,1049,unknown or none,2,4,"female not single, or male single",none,4,car or other,21,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+no checking account,9,all paid at this bank,other,2799,unknown or none,3,2,"male, married or widowed",none,2,unknown or none,36,none,for free,2,skilled,3 or more,no,no,good,30 to 39
+below 0 DM,12,no credits or all paid,retraining,841,below 100 DM,4,2,"female not single, or male single",none,4,unknown or none,23,none,for free,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+no checking account,12,all paid at this bank,other,2122,unknown or none,3,3,"male, married or widowed",none,2,unknown or none,39,none,for free,2,"unskilled, resident",3 or more,no,yes,good,30 to 39
+no checking account,12,all paid at this bank,other,2171,unknown or none,3,4,"male, married or widowed",none,4,car or other,38,bank,rent,2,"unskilled, resident",0 to 2,no,yes,good,30 to 39
+no checking account,10,all paid at this bank,other,2241,unknown or none,2,1,"male, married or widowed",none,3,unknown or none,48,none,for free,2,"unskilled, resident",3 or more,no,yes,good,40 to 49
+no checking account,8,all paid at this bank,other,3398,unknown or none,4,1,"male, married or widowed",none,4,unknown or none,39,none,rent,2,"unskilled, resident",0 to 2,no,yes,good,30 to 39
+no checking account,6,all paid at this bank,other,1361,unknown or none,2,2,"male, married or widowed",none,4,unknown or none,40,none,rent,1,"unskilled, resident",3 or more,no,yes,good,40 to 49
+200 DM or more,18,all paid at this bank,furniture,1098,unknown or none,1,4,"female not single, or male single",none,4,savings or life insurance,65,none,rent,2,"unskilled, non-resident",0 to 2,no,no,good,50 and over
+below 0 DM,24,no credits or all paid,furniture,3758,100 to 500 DM,1,1,"female not single, or male single",none,4,real estate,23,none,for free,1,"unskilled, non-resident",0 to 2,no,no,good,18 to 29
+no checking account,11,all paid at this bank,other,3905,unknown or none,3,2,"male, married or widowed",none,2,unknown or none,36,none,for free,2,skilled,3 or more,no,no,good,30 to 39
+no checking account,30,all paid at this bank,new car,6187,below 100 DM,4,1,"female, single",none,4,savings or life insurance,24,none,for free,2,skilled,0 to 2,no,no,good,18 to 29
+no checking account,6,all paid at this bank,furniture,1957,unknown or none,4,1,"female not single, or male single",none,4,savings or life insurance,31,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+below 0 DM,48,paid duly so far,business,7582,below 100 DM,1,2,"male, married or widowed",none,4,real estate,31,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+no checking account,18,no credits or all paid,furniture,1936,1000 DM or more,4,2,"female, single",none,4,savings or life insurance,23,none,for free,2,"unskilled, resident",0 to 2,no,no,good,18 to 29
+no checking account,6,no credits or all paid,furniture,2647,100 to 500 DM,3,2,"male, married or widowed",none,3,unknown or none,44,none,for free,1,skilled,3 or more,no,no,good,40 to 49
+no checking account,11,all paid at this bank,other,3939,unknown or none,3,1,"male, married or widowed",none,2,unknown or none,40,none,rent,2,"unskilled, resident",3 or more,no,no,good,40 to 49
+below 0 DM,18,no credits or all paid,furniture,3213,100 to 500 DM,2,1,"female, single",none,3,unknown or none,25,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,36,all paid at this bank,furniture,2337,unknown or none,5,4,"male, married or widowed",none,4,unknown or none,36,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,11,all paid at this bank,other,7228,unknown or none,3,1,"male, married or widowed",none,4,car or other,39,none,rent,2,"unskilled, resident",0 to 2,no,no,good,30 to 39
+no checking account,6,all paid at this bank,other,3676,unknown or none,3,1,"male, married or widowed",none,3,unknown or none,37,none,for free,3,skilled,3 or more,no,no,good,30 to 39
+below 0 DM,12,all paid at this bank,other,3124,unknown or none,2,1,"male, married or widowed",none,3,unknown or none,49,bank,rent,2,"unskilled, resident",3 or more,no,no,good,40 to 49
+below 0 DM,36,no credits or all paid,appliances,2384,unknown or none,2,4,"male, married or widowed",none,1,real estate,33,none,for free,1,"unskilled, resident",0 to 2,no,no,bad,30 to 39
+below 0 DM,12,all paid at this bank,radio or television,1424,unknown or none,4,4,"male, married or widowed",none,3,car or other,26,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+no checking account,6,all paid at this bank,other,4716,1000 DM or more,2,1,"male, married or widowed",none,3,unknown or none,44,none,rent,2,"unskilled, resident",3 or more,no,no,good,40 to 49
+below 0 DM,11,paid duly so far,furniture,4771,unknown or none,4,2,"male, married or widowed",none,4,car or other,51,none,rent,1,skilled,0 to 2,no,no,good,50 and over
+no checking account,12,no credits or all paid,used car,652,unknown or none,5,4,"female not single, or male single",none,4,car or other,24,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,9,all paid at this bank,furniture,1154,unknown or none,5,2,"male, married or widowed",none,4,unknown or none,37,none,rent,3,"unskilled, resident",0 to 2,no,no,good,30 to 39
+200 DM or more,15,no credits or all paid,other,3556,1000 DM or more,3,3,"male, married or widowed",none,2,real estate,29,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+0 to 200 DM,42,all paid at this bank,new car,4796,unknown or none,5,4,"male, married or widowed",none,4,real estate,56,none,own,1,skilled,0 to 2,no,no,good,50 and over
+0 to 200 DM,30,all paid at this bank,furniture,3017,unknown or none,5,4,"male, married or widowed",none,4,car or other,47,none,rent,1,skilled,0 to 2,no,no,good,40 to 49
+200 DM or more,36,all paid at this bank,other,3535,unknown or none,4,4,"male, married or widowed",none,4,savings or life insurance,37,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,36,all paid at this bank,other,6614,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,34,none,rent,2,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,no credits or all paid,furniture,1376,100 to 500 DM,4,4,"female not single, or male single",none,1,savings or life insurance,28,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+no checking account,15,no credits or all paid,other,1721,unknown or none,2,2,"male, married or widowed",none,3,unknown or none,36,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+no checking account,6,all paid at this bank,other,860,unknown or none,5,1,"female not single, or male single",none,4,real estate,39,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,12,all paid at this bank,other,1495,unknown or none,5,4,"male, married or widowed",none,1,unknown or none,38,none,rent,2,"unskilled, resident",3 or more,no,no,good,30 to 39
+200 DM or more,12,all paid at this bank,furniture,1934,unknown or none,5,2,"male, married or widowed",none,2,real estate,26,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,18,no credits or all paid,new car,3378,1000 DM or more,3,2,"male, married or widowed",none,1,car or other,31,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,all paid at this bank,new car,3868,unknown or none,5,4,"female not single, or male single",none,2,savings or life insurance,41,none,for free,2,manager or highly qualified,0 to 2,yes,no,good,40 to 49
+200 DM or more,12,all paid at this bank,appliances,996,1000 DM or more,4,4,"female not single, or male single",none,4,unknown or none,23,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+no checking account,24,no credits or all paid,business,1755,unknown or none,5,4,"female not single, or male single",guarantor,4,unknown or none,58,none,rent,1,"unskilled, resident",0 to 2,yes,no,good,50 and over
+200 DM or more,18,all paid at this bank,other,1028,unknown or none,3,4,"female not single, or male single",none,3,unknown or none,36,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+below 0 DM,24,all paid at this bank,retraining,2825,1000 DM or more,4,4,"male, married or widowed",none,3,real estate,34,none,rent,2,skilled,3 or more,yes,no,good,30 to 39
+below 0 DM,18,no credits or all paid,repairs,1239,1000 DM or more,3,4,"male, married or widowed",none,4,real estate,61,none,own,1,skilled,0 to 2,no,no,good,50 and over
+no checking account,18,no credits or all paid,other,1216,unknown or none,2,4,"female not single, or male single",none,3,savings or life insurance,23,none,for free,1,skilled,0 to 2,yes,no,bad,18 to 29
+200 DM or more,24,no credits or all paid,retraining,1258,unknown or none,4,4,"male, married or widowed",none,1,unknown or none,25,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,18,all paid at this bank,repairs,1864,below 100 DM,3,4,"female not single, or male single",none,2,unknown or none,30,none,rent,2,skilled,0 to 2,no,no,bad,30 to 39
+200 DM or more,24,no credits or all paid,other,1474,below 100 DM,2,4,"female, single",none,3,unknown or none,33,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+no checking account,24,all paid at this bank,retraining,1382,below 100 DM,4,4,"male, married or widowed",none,1,unknown or none,26,none,rent,2,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,12,no credits or all paid,other,640,unknown or none,3,4,"male, divorced or separated",none,2,unknown or none,49,none,rent,1,"unskilled, resident",0 to 2,no,no,good,40 to 49
+0 to 200 DM,36,no credits or all paid,furniture,3919,unknown or none,3,2,"male, married or widowed",none,2,unknown or none,23,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,9,all paid at this bank,other,1224,unknown or none,3,3,"male, married or widowed",none,1,unknown or none,30,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,12,all paid at this bank,furniture,2331,1000 DM or more,5,1,"male, married or widowed",co-applicant,4,unknown or none,49,none,rent,1,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,24,no credits or all paid,new car,6313,1000 DM or more,5,3,"male, married or widowed",none,4,savings or life insurance,41,none,rent,1,manager or highly qualified,3 or more,yes,no,good,40 to 49
+no checking account,12,all paid at this bank,furniture,385,unknown or none,4,4,"female not single, or male single",none,3,unknown or none,58,none,rent,4,"unskilled, resident",0 to 2,yes,no,good,50 and over
+200 DM or more,12,all paid at this bank,furniture,1655,unknown or none,5,2,"male, married or widowed",none,4,unknown or none,63,none,rent,2,"unskilled, resident",0 to 2,yes,no,good,50 and over
+no checking account,15,no credits or all paid,furniture,1053,unknown or none,2,4,"female, single",none,2,unknown or none,27,none,rent,1,skilled,0 to 2,no,yes,good,18 to 29
+200 DM or more,21,no credits or all paid,furniture,3160,1000 DM or more,5,4,"male, married or widowed",none,3,car or other,41,none,rent,1,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,36,no credits or all paid,other,3079,1000 DM or more,3,4,"male, married or widowed",none,4,unknown or none,36,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,12,all paid at this bank,other,1163,100 to 500 DM,3,4,"male, married or widowed",none,4,unknown or none,44,none,rent,1,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,24,no credits or all paid,new car,2679,unknown or none,2,4,"female not single, or male single",none,1,real estate,29,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,18 to 29
+200 DM or more,48,all paid at this bank,furniture,3578,1000 DM or more,5,4,"male, married or widowed",none,1,unknown or none,47,none,rent,1,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,36,paid duly so far,other,10875,unknown or none,5,2,"male, married or widowed",none,2,savings or life insurance,45,none,rent,2,skilled,3 or more,yes,no,good,40 to 49
+no checking account,12,paid duly so far,other,1344,unknown or none,3,4,"male, married or widowed",none,2,unknown or none,43,none,rent,2,"unskilled, resident",3 or more,no,no,good,40 to 49
+200 DM or more,6,all paid at this bank,furniture,1237,below 100 DM,3,1,"female not single, or male single",none,1,car or other,27,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,12,no credits or all paid,furniture,3077,unknown or none,3,2,"male, married or widowed",none,4,savings or life insurance,52,none,rent,1,skilled,0 to 2,yes,no,good,50 and over
+200 DM or more,24,no credits or all paid,furniture,2284,unknown or none,4,4,"male, married or widowed",none,2,savings or life insurance,28,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+below 0 DM,12,no credits or all paid,furniture,1567,unknown or none,3,1,"female not single, or male single",none,1,savings or life insurance,22,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,24,paid duly so far,other,2032,unknown or none,5,4,"male, married or widowed",none,4,real estate,60,none,own,2,skilled,0 to 2,yes,no,good,50 and over
+below 0 DM,21,all paid at this bank,used car,2745,500 to 1000 DM,4,3,"male, married or widowed",none,2,savings or life insurance,32,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,30,no credits or all paid,furniture,1867,1000 DM or more,5,4,"male, married or widowed",none,4,savings or life insurance,58,none,rent,1,skilled,0 to 2,yes,no,good,50 and over
+200 DM or more,36,no credits or all paid,furniture,2299,100 to 500 DM,5,4,"male, married or widowed",none,4,savings or life insurance,39,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,24,no credits or all paid,used car,929,1000 DM or more,4,4,"male, married or widowed",none,2,savings or life insurance,31,stores,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+0 to 200 DM,12,no credits or all paid,furniture,3399,1000 DM or more,5,2,"male, married or widowed",none,3,savings or life insurance,37,none,rent,1,manager or highly qualified,0 to 2,no,no,good,30 to 39
+below 0 DM,9,no credits or all paid,used car,2030,1000 DM or more,4,2,"male, married or widowed",none,1,savings or life insurance,24,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,21,all paid at this bank,new car,3275,unknown or none,5,1,"male, married or widowed",none,4,savings or life insurance,36,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,all paid at this bank,other,1940,500 to 1000 DM,5,4,"male, married or widowed",none,4,unknown or none,60,none,rent,1,skilled,0 to 2,yes,no,good,50 and over
+no checking account,21,all paid at this bank,other,1602,unknown or none,5,4,"female, single",none,3,savings or life insurance,30,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,15,no credits or all paid,furniture,1979,1000 DM or more,5,4,"male, married or widowed",none,2,savings or life insurance,35,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,24,all paid at this bank,other,2022,unknown or none,3,4,"female not single, or male single",none,4,savings or life insurance,37,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,36,all paid at this bank,furniture,3342,1000 DM or more,5,4,"male, married or widowed",none,2,savings or life insurance,51,none,rent,1,skilled,0 to 2,yes,no,good,50 and over
+below 0 DM,18,no credits or all paid,other,5866,below 100 DM,3,2,"male, married or widowed",none,2,savings or life insurance,30,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+0 to 200 DM,15,all paid at this bank,new car,2360,100 to 500 DM,3,2,"male, married or widowed",none,2,savings or life insurance,36,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,15,all paid at this bank,used car,1520,1000 DM or more,5,4,"male, married or widowed",none,4,car or other,63,none,rent,1,skilled,0 to 2,no,no,good,50 and over
+no checking account,12,no credits or all paid,other,3651,500 to 1000 DM,3,1,"male, married or widowed",none,3,car or other,31,none,rent,1,skilled,3 or more,no,no,good,30 to 39
+200 DM or more,24,all paid at this bank,new car,2346,unknown or none,4,4,"male, married or widowed",none,3,savings or life insurance,35,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,36,paid duly so far,furniture,4454,unknown or none,3,4,"female not single, or male single",none,4,unknown or none,34,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+no checking account,6,all paid at this bank,other,666,500 to 1000 DM,4,3,"female not single, or male single",none,4,unknown or none,39,none,rent,2,"unskilled, resident",0 to 2,yes,no,good,30 to 39
+below 0 DM,24,paid duly so far,other,1965,1000 DM or more,3,4,"female not single, or male single",none,4,savings or life insurance,42,none,for free,2,skilled,0 to 2,yes,no,good,40 to 49
+below 0 DM,12,all paid at this bank,other,1995,below 100 DM,2,4,"male, married or widowed",none,1,savings or life insurance,27,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,30,no credits or all paid,furniture,2991,1000 DM or more,5,2,"female not single, or male single",none,4,savings or life insurance,25,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,30,delays before,retraining,4221,unknown or none,3,2,"female not single, or male single",none,1,savings or life insurance,28,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+no checking account,9,no credits or all paid,furniture,1364,unknown or none,4,3,"male, married or widowed",none,4,unknown or none,59,none,rent,1,skilled,0 to 2,no,no,good,50 and over
+below 0 DM,18,all paid at this bank,used car,6361,unknown or none,5,2,"male, married or widowed",none,1,real estate,41,none,rent,1,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,27,all paid at this bank,used car,4526,500 to 1000 DM,2,4,"male, married or widowed",none,2,unknown or none,32,stores,rent,2,"unskilled, resident",3 or more,yes,no,good,30 to 39
+below 0 DM,12,all paid at this bank,furniture,3573,unknown or none,3,1,"female not single, or male single",none,1,unknown or none,23,none,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+below 0 DM,36,paid duly so far,retraining,4455,unknown or none,3,2,"male, divorced or separated",none,2,unknown or none,30,stores,rent,2,manager or highly qualified,0 to 2,yes,no,bad,30 to 39
+no checking account,9,no credits or all paid,used car,2136,unknown or none,3,3,"male, married or widowed",none,2,unknown or none,25,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,42,all paid at this bank,retraining,5954,unknown or none,4,2,"female not single, or male single",none,1,unknown or none,41,bank,rent,2,"unskilled, resident",0 to 2,no,no,good,40 to 49
+200 DM or more,24,all paid at this bank,used car,3777,500 to 1000 DM,3,4,"male, married or widowed",none,4,unknown or none,40,none,rent,1,skilled,0 to 2,yes,no,good,40 to 49
+no checking account,15,no credits or all paid,retraining,806,unknown or none,3,4,"female not single, or male single",none,4,car or other,22,none,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+below 0 DM,24,paid duly so far,retraining,4712,1000 DM or more,3,4,"male, married or widowed",none,2,car or other,34,bank,rent,2,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+below 0 DM,36,paid duly so far,other,7432,unknown or none,3,2,"female not single, or male single",none,2,car or other,54,none,for free,1,skilled,0 to 2,no,no,good,50 and over
+200 DM or more,24,all paid at this bank,furniture,1851,unknown or none,4,4,"female, single",guarantor,2,savings or life insurance,33,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,no credits or all paid,other,1393,unknown or none,3,2,"male, married or widowed",guarantor,2,unknown or none,31,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,12,all paid at this bank,retraining,1412,unknown or none,3,4,"female not single, or male single",guarantor,2,unknown or none,29,none,rent,2,manager or highly qualified,0 to 2,yes,no,good,18 to 29
+200 DM or more,18,no credits or all paid,furniture,1473,unknown or none,2,3,"female, single",none,4,unknown or none,39,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,no credits or all paid,furniture,1533,unknown or none,2,4,"female not single, or male single",none,3,savings or life insurance,38,stores,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,12,all paid at this bank,repairs,2012,1000 DM or more,4,4,"female not single, or male single",none,2,savings or life insurance,61,none,rent,1,skilled,0 to 2,no,no,good,50 and over
+no checking account,15,no credits or all paid,other,3959,unknown or none,3,3,"female not single, or male single",none,2,car or other,29,none,rent,1,skilled,0 to 2,yes,no,bad,18 to 29
+no checking account,6,no credits or all paid,used car,428,unknown or none,5,2,"female not single, or male single",none,1,car or other,49,bank,rent,1,skilled,0 to 2,yes,no,good,40 to 49
+below 0 DM,12,all paid at this bank,other,2366,100 to 500 DM,4,3,"male, divorced or separated",none,3,savings or life insurance,36,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,12,no credits or all paid,used car,763,unknown or none,3,4,"female not single, or male single",none,1,unknown or none,26,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+below 0 DM,21,no credits or all paid,used car,3976,1000 DM or more,4,2,"male, married or widowed",none,3,savings or life insurance,35,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+below 0 DM,18,no credits or all paid,other,6260,unknown or none,4,3,"male, married or widowed",none,3,unknown or none,28,none,for free,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+below 0 DM,9,all paid at this bank,used car,1919,unknown or none,4,4,"male, married or widowed",none,3,savings or life insurance,35,none,for free,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,no credits or all paid,new car,2603,500 to 1000 DM,3,2,"female not single, or male single",none,4,savings or life insurance,28,none,for free,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,9,all paid at this bank,repairs,936,100 to 500 DM,5,4,"male, married or widowed",none,2,savings or life insurance,52,none,rent,2,skilled,0 to 2,yes,no,good,50 and over
+200 DM or more,24,no credits or all paid,used car,3062,100 to 500 DM,5,4,"male, married or widowed",none,3,real estate,32,none,for free,1,skilled,0 to 2,yes,no,good,30 to 39
+below 0 DM,36,no credits or all paid,furniture,4795,unknown or none,2,4,"female not single, or male single",none,1,real estate,30,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,36,all paid at this bank,new car,5842,unknown or none,5,2,"male, married or widowed",none,2,car or other,35,none,rent,2,skilled,3 or more,yes,no,good,30 to 39
+below 0 DM,6,no credits or all paid,furniture,2063,unknown or none,2,4,"female, single",none,3,savings or life insurance,30,none,for free,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,15,all paid at this bank,furniture,1459,unknown or none,3,4,"female not single, or male single",none,2,savings or life insurance,43,none,rent,1,"unskilled, resident",0 to 2,no,no,good,40 to 49
+200 DM or more,15,no credits or all paid,furniture,1213,100 to 500 DM,5,4,"male, married or widowed",none,3,car or other,47,stores,rent,1,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,24,all paid at this bank,furniture,5103,unknown or none,2,3,"female, single",none,3,real estate,47,none,own,3,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,15,no credits or all paid,radio or television,874,1000 DM or more,2,4,"female not single, or male single",none,1,unknown or none,24,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,6,no credits or all paid,used car,2978,100 to 500 DM,3,1,"male, married or widowed",none,2,savings or life insurance,32,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,18,no credits or all paid,other,1820,unknown or none,3,2,"female, single",none,2,car or other,30,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,all paid at this bank,furniture,2872,below 100 DM,5,3,"male, married or widowed",none,4,unknown or none,36,none,rent,1,skilled,3 or more,yes,no,good,30 to 39
+0 to 200 DM,24,no credits or all paid,used car,1925,unknown or none,3,2,"male, married or widowed",none,2,unknown or none,26,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,18,no credits or all paid,used car,2515,unknown or none,3,3,"male, married or widowed",none,4,unknown or none,43,none,rent,1,skilled,0 to 2,yes,no,good,40 to 49
+0 to 200 DM,6,no credits or all paid,used car,2116,unknown or none,3,2,"male, married or widowed",none,2,unknown or none,41,none,rent,1,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,18,no credits or all paid,furniture,1453,unknown or none,2,3,"female not single, or male single",none,1,unknown or none,26,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,10,no credits or all paid,other,1364,unknown or none,3,2,"female not single, or male single",none,4,savings or life insurance,64,none,rent,1,skilled,0 to 2,yes,no,good,50 and over
+200 DM or more,6,no credits or all paid,used car,1543,500 to 1000 DM,3,4,"male, divorced or separated",none,2,unknown or none,33,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+below 0 DM,12,no credits or all paid,other,1318,500 to 1000 DM,5,4,"male, married or widowed",none,4,unknown or none,54,none,rent,1,skilled,0 to 2,yes,no,good,50 and over
+no checking account,24,critical account,other,2325,below 100 DM,4,2,"male, married or widowed",none,3,savings or life insurance,32,bank,rent,1,skilled,0 to 2,no,no,good,30 to 39
+below 0 DM,6,all paid at this bank,vacation,932,1000 DM or more,4,1,"female not single, or male single",none,3,car or other,39,none,rent,2,"unskilled, resident",0 to 2,no,no,good,30 to 39
+0 to 200 DM,24,all paid at this bank,furniture,3148,1000 DM or more,3,3,"male, married or widowed",none,2,savings or life insurance,31,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,36,no credits or all paid,furniture,3835,1000 DM or more,5,2,"female not single, or male single",none,4,unknown or none,45,none,rent,1,"unskilled, resident",0 to 2,yes,no,good,40 to 49
+200 DM or more,9,no credits or all paid,repairs,3832,1000 DM or more,5,1,"male, married or widowed",none,4,unknown or none,64,none,rent,1,"unskilled, resident",0 to 2,no,no,good,50 and over
+below 0 DM,24,no credits or all paid,furniture,5084,1000 DM or more,5,2,"female not single, or male single",none,4,savings or life insurance,42,none,rent,1,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,9,all paid at this bank,used car,2406,unknown or none,1,2,"male, married or widowed",none,3,savings or life insurance,31,none,rent,1,manager or highly qualified,0 to 2,no,no,good,30 to 39
+200 DM or more,36,no credits or all paid,furniture,2394,1000 DM or more,3,4,"female not single, or male single",none,4,savings or life insurance,25,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,21,no credits or all paid,new car,2476,1000 DM or more,5,4,"male, married or widowed",none,4,unknown or none,46,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,40 to 49
+no checking account,24,no credits or all paid,new car,2964,1000 DM or more,5,4,"male, married or widowed",none,4,real estate,49,bank,own,1,skilled,3 or more,yes,no,good,40 to 49
+no checking account,12,no credits or all paid,used car,1262,1000 DM or more,5,2,"male, divorced or separated",none,4,car or other,49,none,rent,1,"unskilled, resident",0 to 2,yes,no,good,40 to 49
+200 DM or more,12,no credits or all paid,retraining,1542,unknown or none,4,2,"male, married or widowed",none,4,savings or life insurance,36,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+below 0 DM,24,all paid at this bank,furniture,1743,unknown or none,5,4,"male, married or widowed",none,2,car or other,48,none,rent,2,"unskilled, resident",0 to 2,no,no,good,40 to 49
+0 to 200 DM,12,critical account,furniture,409,500 to 1000 DM,3,3,"female not single, or male single",none,3,unknown or none,42,none,for free,2,skilled,0 to 2,no,no,good,40 to 49
+200 DM or more,12,no credits or all paid,furniture,2171,unknown or none,2,2,"female not single, or male single",none,2,savings or life insurance,29,bank,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,48,all paid at this bank,new car,8858,1000 DM or more,4,2,"male, married or widowed",none,1,real estate,35,none,own,2,skilled,0 to 2,yes,no,good,30 to 39
+below 0 DM,24,no credits or all paid,other,3512,below 100 DM,4,2,"male, married or widowed",none,3,savings or life insurance,38,bank,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+below 0 DM,12,no credits or all paid,furniture,1158,100 to 500 DM,3,3,"male, divorced or separated",none,1,savings or life insurance,26,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,24,all paid at this bank,furniture,2684,unknown or none,3,4,"male, married or widowed",none,2,unknown or none,35,none,rent,2,"unskilled, resident",0 to 2,no,no,good,30 to 39
+no checking account,12,no credits or all paid,furniture,1498,unknown or none,3,4,"female not single, or male single",none,1,savings or life insurance,23,bank,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,30,all paid at this bank,furniture,5954,unknown or none,4,3,"male, married or widowed",co-applicant,2,savings or life insurance,38,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+below 0 DM,48,critical account,retraining,6416,unknown or none,5,4,"female not single, or male single",none,3,real estate,59,none,for free,1,skilled,0 to 2,no,no,bad,50 and over
+below 0 DM,12,all paid at this bank,used car,3617,unknown or none,5,1,"male, married or widowed",none,4,savings or life insurance,28,none,for free,3,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,12,all paid at this bank,furniture,1291,unknown or none,3,4,"female not single, or male single",none,2,car or other,35,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+0 to 200 DM,24,all paid at this bank,retraining,1275,500 to 1000 DM,3,2,"male, divorced or separated",none,4,unknown or none,36,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,no credits or all paid,used car,3972,unknown or none,4,2,"female not single, or male single",none,4,car or other,25,none,for free,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,15,all paid at this bank,used car,3343,unknown or none,3,4,"male, married or widowed",none,2,real estate,28,none,own,1,skilled,0 to 2,yes,no,good,18 to 29
+0 to 200 DM,15,no credits or all paid,repairs,392,unknown or none,2,4,"female not single, or male single",none,4,car or other,23,none,for free,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,9,all paid at this bank,other,2134,unknown or none,3,4,"male, married or widowed",none,4,savings or life insurance,48,none,rent,3,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,30,all paid at this bank,furniture,5771,unknown or none,4,4,"female not single, or male single",none,2,savings or life insurance,25,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,24,all paid at this bank,retraining,4526,unknown or none,3,3,"male, married or widowed",none,2,unknown or none,74,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,50 and over
+200 DM or more,15,all paid at this bank,used car,2788,unknown or none,4,2,"female not single, or male single",co-applicant,3,savings or life insurance,24,bank,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,6,all paid at this bank,furniture,1382,unknown or none,3,1,"female not single, or male single",none,1,savings or life insurance,28,none,rent,2,skilled,0 to 2,yes,no,good,18 to 29
+0 to 200 DM,36,no credits or all paid,furniture,5848,unknown or none,3,4,"male, married or widowed",none,1,savings or life insurance,24,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+no checking account,12,no credits or all paid,other,1228,unknown or none,3,4,"female not single, or male single",none,2,unknown or none,24,none,rent,1,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+0 to 200 DM,12,no credits or all paid,furniture,1297,unknown or none,3,3,"female, single",none,4,unknown or none,23,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,24,no credits or all paid,furniture,1552,unknown or none,4,3,"male, married or widowed",none,1,savings or life insurance,32,bank,rent,1,skilled,3 or more,no,no,good,30 to 39
+200 DM or more,12,no credits or all paid,furniture,1963,unknown or none,4,4,"male, married or widowed",none,2,savings or life insurance,31,none,for free,2,manager or highly qualified,3 or more,yes,no,good,30 to 39
+200 DM or more,24,no credits or all paid,furniture,3235,100 to 500 DM,5,3,"male, divorced or separated",none,2,savings or life insurance,36,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,all paid at this bank,retraining,4139,below 100 DM,3,3,"male, married or widowed",none,3,car or other,27,none,rent,2,"unskilled, resident",0 to 2,yes,no,good,18 to 29
+below 0 DM,12,all paid at this bank,new car,1804,below 100 DM,2,3,"male, married or widowed",none,4,car or other,44,none,rent,1,skilled,0 to 2,no,no,good,40 to 49
+200 DM or more,18,no credits or all paid,retraining,1950,unknown or none,4,4,"male, married or widowed",none,1,savings or life insurance,34,stores,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,48,paid duly so far,furniture,12749,100 to 500 DM,4,4,"male, married or widowed",none,1,savings or life insurance,37,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,9,no credits or all paid,radio or television,1236,unknown or none,2,1,"female not single, or male single",none,4,unknown or none,23,none,for free,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,18,all paid at this bank,other,1055,unknown or none,2,4,"female not single, or male single",none,1,car or other,30,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+no checking account,30,delays before,retraining,8072,1000 DM or more,2,2,"male, married or widowed",none,3,savings or life insurance,25,bank,rent,3,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,30,all paid at this bank,furniture,2831,unknown or none,3,4,"female not single, or male single",none,2,savings or life insurance,33,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,9,no credits or all paid,retraining,1449,unknown or none,4,3,"female not single, or male single",none,2,savings or life insurance,27,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,36,no credits or all paid,retraining,5742,below 100 DM,4,2,"male, married or widowed",none,2,savings or life insurance,31,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,12,no credits or all paid,other,2390,1000 DM or more,5,4,"male, married or widowed",none,3,savings or life insurance,50,none,rent,1,skilled,0 to 2,yes,no,good,50 and over
+200 DM or more,24,no credits or all paid,furniture,3430,100 to 500 DM,5,3,"male, married or widowed",none,2,savings or life insurance,31,none,rent,1,skilled,3 or more,yes,no,good,30 to 39
+below 0 DM,36,no credits or all paid,repairs,2273,unknown or none,4,3,"male, married or widowed",none,1,savings or life insurance,32,none,rent,2,skilled,3 or more,no,no,good,30 to 39
+0 to 200 DM,21,no credits or all paid,other,2923,below 100 DM,3,1,"female not single, or male single",none,1,savings or life insurance,28,bank,rent,1,manager or highly qualified,0 to 2,yes,no,good,18 to 29
+200 DM or more,24,no credits or all paid,furniture,1901,below 100 DM,3,4,"male, married or widowed",none,4,savings or life insurance,29,none,for free,1,manager or highly qualified,0 to 2,yes,no,good,18 to 29
+below 0 DM,36,no credits or all paid,repairs,3711,1000 DM or more,3,2,"female, single",none,2,savings or life insurance,27,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,48,no credits or all paid,other,8487,1000 DM or more,4,1,"female not single, or male single",none,2,savings or life insurance,24,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,24,no credits or all paid,other,2255,1000 DM or more,2,4,"male, married or widowed",none,1,car or other,54,none,rent,1,skilled,0 to 2,no,no,good,50 and over
+200 DM or more,12,no credits or all paid,furniture,1262,unknown or none,3,3,"male, married or widowed",none,2,savings or life insurance,25,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,33,all paid at this bank,new car,7253,unknown or none,4,3,"male, married or widowed",none,2,savings or life insurance,35,none,rent,2,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,6,all paid at this bank,other,6761,unknown or none,4,1,"male, married or widowed",none,3,real estate,45,none,rent,2,manager or highly qualified,3 or more,yes,no,good,40 to 49
+200 DM or more,18,all paid at this bank,used car,1817,unknown or none,3,4,"female not single, or male single",none,2,real estate,28,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,12,no credits or all paid,furniture,2141,below 100 DM,4,3,"male, married or widowed",none,1,real estate,35,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,48,critical account,retraining,3609,unknown or none,3,1,"female not single, or male single",none,1,unknown or none,27,stores,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,30,no credits or all paid,furniture,2333,100 to 500 DM,5,4,"male, married or widowed",none,2,savings or life insurance,30,bank,rent,1,manager or highly qualified,0 to 2,no,no,good,30 to 39
+200 DM or more,28,critical account,new car,7824,1000 DM or more,2,3,"male, married or widowed",guarantor,4,unknown or none,40,bank,for free,2,skilled,3 or more,yes,no,good,40 to 49
+0 to 200 DM,18,critical account,furniture,1445,1000 DM or more,4,4,"male, married or widowed",none,4,savings or life insurance,49,bank,rent,1,"unskilled, resident",0 to 2,no,no,good,40 to 49
+no checking account,24,no credits or all paid,used car,7721,1000 DM or more,2,1,"female not single, or male single",none,2,car or other,30,none,rent,1,skilled,0 to 2,yes,yes,good,30 to 39
+no checking account,21,no credits or all paid,other,3763,1000 DM or more,4,2,"male, married or widowed",co-applicant,2,unknown or none,24,none,rent,1,"unskilled, resident",0 to 2,no,yes,good,18 to 29
+below 0 DM,18,no credits or all paid,retraining,4439,unknown or none,5,1,"male, married or widowed",co-applicant,1,unknown or none,33,bank,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+no checking account,12,no credits or all paid,furniture,1107,unknown or none,3,2,"male, married or widowed",none,2,unknown or none,20,none,for free,1,manager or highly qualified,3 or more,yes,no,good,18 to 29
+below 0 DM,15,no credits or all paid,furniture,1444,1000 DM or more,2,4,"male, married or widowed",none,1,car or other,23,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,48,critical account,other,12169,1000 DM or more,1,4,"male, married or widowed",co-applicant,4,real estate,36,none,own,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,9,no credits or all paid,furniture,2753,below 100 DM,5,3,"male, married or widowed",co-applicant,4,savings or life insurance,35,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+0 to 200 DM,4,no credits or all paid,other,1494,1000 DM or more,2,1,"male, married or widowed",none,2,unknown or none,29,none,rent,1,"unskilled, resident",3 or more,no,yes,good,18 to 29
+no checking account,24,critical account,used car,2828,100 to 500 DM,3,4,"male, married or widowed",none,4,unknown or none,22,stores,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+no checking account,24,critical account,used car,2483,100 to 500 DM,3,4,"male, married or widowed",none,4,unknown or none,22,stores,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+0 to 200 DM,6,all paid at this bank,other,1299,unknown or none,3,1,"male, married or widowed",none,1,unknown or none,74,none,rent,3,"unskilled, non-resident",3 or more,no,yes,good,50 and over
+below 0 DM,9,no credits or all paid,other,1549,1000 DM or more,2,4,"male, married or widowed",none,2,unknown or none,35,none,rent,1,"unskilled, non-resident",0 to 2,no,no,good,30 to 39
+0 to 200 DM,10,no credits or all paid,other,3949,unknown or none,2,1,"male, married or widowed",guarantor,1,car or other,37,none,rent,1,"unskilled, resident",3 or more,no,no,good,30 to 39
+200 DM or more,10,no credits or all paid,new car,2901,1000 DM or more,2,1,"female not single, or male single",none,4,unknown or none,31,none,for free,1,skilled,0 to 2,no,no,good,30 to 39
+0 to 200 DM,6,no credits or all paid,other,709,500 to 1000 DM,2,2,"female, single",none,2,unknown or none,27,none,rent,1,"unskilled, non-resident",0 to 2,no,yes,good,18 to 29
+no checking account,47,no credits or all paid,other,10722,unknown or none,2,1,"female not single, or male single",none,1,unknown or none,35,none,rent,1,"unskilled, resident",0 to 2,yes,no,good,30 to 39
+200 DM or more,10,no credits or all paid,other,1287,1000 DM or more,5,4,"male, married or widowed",co-applicant,2,car or other,45,none,rent,1,"unskilled, resident",0 to 2,no,yes,good,40 to 49
+no checking account,18,critical account,furniture,1940,unknown or none,2,3,"male, married or widowed",co-applicant,4,real estate,36,bank,own,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+0 to 200 DM,30,all paid at this bank,furniture,3656,1000 DM or more,5,4,"male, married or widowed",none,4,car or other,49,stores,rent,2,"unskilled, resident",0 to 2,no,no,good,40 to 49
+200 DM or more,24,paid duly so far,new car,4679,unknown or none,4,3,"male, married or widowed",none,3,savings or life insurance,35,none,rent,2,"unskilled, resident",0 to 2,yes,no,good,30 to 39
+200 DM or more,27,paid duly so far,new car,8613,500 to 1000 DM,3,2,"male, married or widowed",none,2,savings or life insurance,27,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+no checking account,18,no credits or all paid,used car,2659,500 to 1000 DM,3,4,"male, married or widowed",none,2,savings or life insurance,28,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,24,all paid at this bank,furniture,1516,500 to 1000 DM,3,4,"female not single, or male single",none,1,unknown or none,43,none,rent,2,"unskilled, resident",0 to 2,no,no,good,40 to 49
+no checking account,18,no credits or all paid,other,4380,below 100 DM,3,3,"male, married or widowed",none,4,savings or life insurance,35,none,rent,1,"unskilled, resident",3 or more,yes,no,good,30 to 39
+200 DM or more,14,paid duly so far,other,802,unknown or none,3,4,"male, married or widowed",none,2,savings or life insurance,27,none,rent,2,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,21,no credits or all paid,retraining,1572,500 to 1000 DM,5,4,"female not single, or male single",none,4,unknown or none,36,bank,rent,1,"unskilled, resident",0 to 2,no,no,good,30 to 39
+below 0 DM,48,critical account,retraining,3566,below 100 DM,4,4,"male, married or widowed",none,2,savings or life insurance,30,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,24,no credits or all paid,furniture,1278,unknown or none,5,4,"male, married or widowed",none,1,unknown or none,36,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,6,delays before,furniture,426,unknown or none,5,4,"female, single",none,4,savings or life insurance,39,none,rent,1,"unskilled, resident",0 to 2,no,no,good,30 to 39
+200 DM or more,39,no credits or all paid,new car,8588,below 100 DM,5,4,"male, married or widowed",none,2,savings or life insurance,45,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,40 to 49
+no checking account,30,no credits or all paid,new car,3857,unknown or none,3,4,"male, divorced or separated",none,4,car or other,40,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,40 to 49
+below 0 DM,12,no credits or all paid,other,685,unknown or none,4,2,"female, single",none,3,savings or life insurance,25,bank,rent,1,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+no checking account,24,no credits or all paid,furniture,1603,unknown or none,5,4,"female not single, or male single",none,4,savings or life insurance,55,none,rent,1,skilled,0 to 2,no,no,good,50 and over
+200 DM or more,21,no credits or all paid,used car,2241,unknown or none,5,4,"male, married or widowed",none,2,unknown or none,50,none,rent,2,skilled,0 to 2,no,no,good,50 and over
+no checking account,24,no credits or all paid,furniture,2384,unknown or none,5,4,"male, married or widowed",none,4,unknown or none,64,bank,for free,1,"unskilled, resident",0 to 2,no,no,good,50 and over
+200 DM or more,4,no credits or all paid,used car,601,unknown or none,2,1,"female not single, or male single",none,3,unknown or none,23,none,for free,1,"unskilled, resident",3 or more,no,no,good,18 to 29
+200 DM or more,39,no credits or all paid,new car,2569,100 to 500 DM,3,4,"male, married or widowed",none,4,savings or life insurance,24,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,15,all paid at this bank,furniture,1316,100 to 500 DM,3,2,"female, single",none,2,car or other,47,none,rent,2,"unskilled, resident",0 to 2,no,no,good,40 to 49
+200 DM or more,60,no credits or all paid,other,10366,unknown or none,5,2,"male, married or widowed",none,4,car or other,42,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,40 to 49
+200 DM or more,18,no credits or all paid,retraining,1568,below 100 DM,3,3,"female not single, or male single",none,4,car or other,24,none,for free,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,18,all paid at this bank,furniture,629,100 to 500 DM,5,4,"male, married or widowed",none,3,car or other,32,bank,rent,2,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,6,critical account,furniture,1750,100 to 500 DM,5,2,"male, married or widowed",none,4,car or other,45,bank,rent,1,"unskilled, resident",3 or more,no,no,good,40 to 49
+200 DM or more,24,no credits or all paid,new car,3488,below 100 DM,4,3,"female not single, or male single",none,4,savings or life insurance,23,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,18,all paid at this bank,furniture,1800,unknown or none,3,4,"male, married or widowed",none,2,savings or life insurance,24,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,24,paid duly so far,used car,4151,below 100 DM,3,2,"male, married or widowed",none,3,car or other,35,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+below 0 DM,15,no credits or all paid,appliances,2631,below 100 DM,3,3,"female not single, or male single",none,2,unknown or none,25,none,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,21,no credits or all paid,new car,5248,1000 DM or more,3,1,"male, married or widowed",none,3,savings or life insurance,26,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,18,paid duly so far,other,2899,1000 DM or more,5,4,"male, married or widowed",none,4,savings or life insurance,43,none,rent,1,skilled,3 or more,no,no,good,40 to 49
+below 0 DM,18,paid duly so far,appliances,6204,unknown or none,3,2,"male, married or widowed",none,4,unknown or none,44,none,rent,1,"unskilled, resident",3 or more,yes,no,good,40 to 49
+200 DM or more,12,no credits or all paid,furniture,804,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,38,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,36,no credits or all paid,furniture,3595,unknown or none,5,4,"male, married or widowed",none,2,savings or life insurance,28,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,36,all paid at this bank,new car,5711,500 to 1000 DM,5,4,"male, married or widowed",none,2,savings or life insurance,38,none,rent,2,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+0 to 200 DM,15,no credits or all paid,retraining,2687,unknown or none,4,2,"male, married or widowed",none,4,car or other,26,none,for free,1,skilled,0 to 2,yes,no,good,18 to 29
+no checking account,15,paid duly so far,used car,3643,unknown or none,5,1,"female not single, or male single",none,4,car or other,27,none,rent,2,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,10,all paid at this bank,used car,2146,unknown or none,2,1,"female not single, or male single",none,3,unknown or none,23,none,for free,2,skilled,0 to 2,no,no,good,18 to 29
+no checking account,10,no credits or all paid,furniture,2315,unknown or none,5,3,"male, married or widowed",none,4,unknown or none,52,none,rent,1,"unskilled, resident",0 to 2,no,no,good,50 and over
+200 DM or more,5,no credits or all paid,retraining,3448,unknown or none,4,1,"male, married or widowed",none,4,unknown or none,74,none,rent,1,"unskilled, resident",0 to 2,no,no,good,50 and over
+200 DM or more,15,no credits or all paid,used car,2708,unknown or none,2,2,"male, married or widowed",none,3,car or other,27,bank,rent,2,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,11,all paid at this bank,other,1393,unknown or none,2,4,"female not single, or male single",none,4,savings or life insurance,35,none,rent,2,manager or highly qualified,0 to 2,no,no,good,30 to 39
+0 to 200 DM,10,no credits or all paid,used car,1275,unknown or none,2,4,"female not single, or male single",none,2,car or other,23,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,9,no credits or all paid,used car,1313,unknown or none,5,1,"male, married or widowed",none,4,savings or life insurance,20,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,12,no credits or all paid,furniture,1493,unknown or none,2,4,"female not single, or male single",none,3,savings or life insurance,34,none,rent,1,skilled,3 or more,no,no,good,30 to 39
+200 DM or more,22,no credits or all paid,furniture,2675,100 to 500 DM,5,3,"male, married or widowed",none,4,savings or life insurance,40,none,rent,1,skilled,0 to 2,no,no,good,40 to 49
+below 0 DM,9,no credits or all paid,furniture,2118,unknown or none,3,2,"male, married or widowed",none,2,unknown or none,37,none,rent,1,"unskilled, resident",3 or more,no,no,good,30 to 39
+200 DM or more,36,no credits or all paid,other,909,100 to 500 DM,5,4,"male, married or widowed",none,4,car or other,36,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,12,all paid at this bank,used car,1258,unknown or none,2,2,"female not single, or male single",none,4,car or other,22,none,for free,2,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,15,critical account,furniture,1569,below 100 DM,5,4,"male, married or widowed",none,4,savings or life insurance,34,bank,rent,1,"unskilled, resident",3 or more,no,no,good,30 to 39
+200 DM or more,6,no credits or all paid,new car,1236,100 to 500 DM,3,2,"male, married or widowed",none,4,car or other,50,none,for free,1,skilled,0 to 2,no,no,good,50 and over
+200 DM or more,36,paid duly so far,used car,7678,100 to 500 DM,4,2,"female not single, or male single",none,4,savings or life insurance,40,none,rent,2,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,6,no credits or all paid,appliances,660,100 to 500 DM,4,2,"female, single",none,4,unknown or none,23,none,for free,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,24,no credits or all paid,used car,2835,100 to 500 DM,5,3,"male, married or widowed",none,4,car or other,53,none,rent,1,skilled,0 to 2,no,no,good,50 and over
+200 DM or more,24,no credits or all paid,new car,2670,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,35,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,12,critical account,vacation,3447,100 to 500 DM,3,4,"female not single, or male single",none,3,unknown or none,35,none,rent,1,"unskilled, resident",3 or more,no,no,good,30 to 39
+200 DM or more,15,no credits or all paid,furniture,3568,unknown or none,5,4,"female not single, or male single",none,2,savings or life insurance,54,bank,for free,1,manager or highly qualified,0 to 2,yes,no,good,50 and over
+below 0 DM,21,all paid at this bank,retraining,3652,unknown or none,4,2,"male, married or widowed",none,3,car or other,27,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+no checking account,24,no credits or all paid,furniture,3660,unknown or none,3,2,"female not single, or male single",none,4,savings or life insurance,28,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+0 to 200 DM,9,no credits or all paid,furniture,1126,below 100 DM,5,2,"male, divorced or separated",none,4,unknown or none,49,none,rent,1,skilled,0 to 2,no,no,good,40 to 49
+0 to 200 DM,6,paid duly so far,furniture,683,unknown or none,2,2,"female not single, or male single",none,1,car or other,29,bank,rent,1,skilled,0 to 2,no,no,good,18 to 29
+0 to 200 DM,12,no credits or all paid,used car,2251,unknown or none,3,1,"female not single, or male single",none,2,savings or life insurance,46,none,rent,1,"unskilled, resident",0 to 2,no,no,good,40 to 49
+200 DM or more,12,no credits or all paid,new car,4675,1000 DM or more,2,1,"female not single, or male single",none,4,savings or life insurance,20,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,21,paid duly so far,other,2353,unknown or none,3,1,"male, divorced or separated",none,4,car or other,47,none,rent,2,skilled,0 to 2,no,no,good,40 to 49
+no checking account,21,no credits or all paid,furniture,3357,500 to 1000 DM,2,4,"female not single, or male single",none,2,savings or life insurance,29,bank,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,6,no credits or all paid,other,672,unknown or none,1,1,"female not single, or male single",none,4,unknown or none,54,none,rent,1,"unskilled, non-resident",0 to 2,yes,no,good,50 and over
+no checking account,6,all paid at this bank,furniture,338,100 to 500 DM,5,4,"male, married or widowed",none,4,savings or life insurance,52,none,rent,2,skilled,0 to 2,no,no,good,50 and over
+200 DM or more,9,no credits or all paid,furniture,2697,unknown or none,3,1,"male, married or widowed",none,2,unknown or none,32,none,rent,1,skilled,3 or more,no,no,good,30 to 39
+200 DM or more,9,no credits or all paid,other,2507,100 to 500 DM,5,2,"male, married or widowed",none,4,real estate,51,none,own,1,"unskilled, resident",0 to 2,no,no,good,50 and over
+200 DM or more,15,paid duly so far,furniture,1478,unknown or none,3,4,"female, single",none,3,unknown or none,33,bank,rent,2,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,12,all paid at this bank,repairs,3565,1000 DM or more,2,2,"male, married or widowed",none,1,car or other,37,none,rent,2,"unskilled, resident",3 or more,no,no,good,30 to 39
+200 DM or more,15,no credits or all paid,used car,2221,100 to 500 DM,3,2,"female not single, or male single",none,4,savings or life insurance,20,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,6,all paid at this bank,furniture,1898,1000 DM or more,3,1,"male, married or widowed",none,2,unknown or none,34,none,rent,2,"unskilled, resident",3 or more,no,no,good,30 to 39
+below 0 DM,6,paid duly so far,retraining,1449,below 100 DM,5,1,"male, divorced or separated",none,2,savings or life insurance,31,bank,rent,2,skilled,3 or more,no,no,good,30 to 39
+200 DM or more,15,paid duly so far,used car,960,500 to 1000 DM,4,3,"female not single, or male single",none,2,car or other,30,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,36,no credits or all paid,new car,8133,unknown or none,3,1,"female not single, or male single",none,2,car or other,30,bank,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,9,no credits or all paid,used car,2301,below 100 DM,2,2,"female not single, or male single",none,4,car or other,22,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,6,paid duly so far,retraining,1743,below 100 DM,3,1,"male, married or widowed",none,2,unknown or none,34,none,rent,2,"unskilled, resident",0 to 2,no,no,good,30 to 39
+below 0 DM,12,no credits or all paid,used car,983,500 to 1000 DM,2,1,"female not single, or male single",none,4,unknown or none,19,none,for free,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,18,paid duly so far,furniture,2320,unknown or none,1,2,"female, single",none,3,unknown or none,34,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+no checking account,12,critical account,vacation,339,unknown or none,5,4,"female, single",none,1,savings or life insurance,45,bank,rent,1,"unskilled, resident",0 to 2,no,no,good,40 to 49
+0 to 200 DM,24,no credits or all paid,furniture,5152,unknown or none,4,4,"male, married or widowed",none,2,savings or life insurance,25,bank,rent,1,skilled,0 to 2,no,no,good,18 to 29
+0 to 200 DM,24,no credits or all paid,used car,3749,unknown or none,2,2,"female not single, or male single",none,4,savings or life insurance,26,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,9,all paid at this bank,furniture,3074,1000 DM or more,3,1,"male, married or widowed",none,2,unknown or none,33,none,rent,2,skilled,3 or more,no,no,good,30 to 39
+0 to 200 DM,9,no credits or all paid,furniture,745,unknown or none,3,3,"female not single, or male single",none,2,unknown or none,28,none,rent,1,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+200 DM or more,24,no credits or all paid,other,1469,below 100 DM,5,4,"female, single",none,4,unknown or none,41,none,for free,1,"unskilled, resident",0 to 2,no,no,good,40 to 49
+no checking account,6,no credits or all paid,used car,1374,unknown or none,3,1,"male, married or widowed",none,2,unknown or none,36,bank,rent,1,"unskilled, resident",0 to 2,yes,no,good,30 to 39
+200 DM or more,6,critical account,other,783,1000 DM or more,3,1,"male, married or widowed",guarantor,2,unknown or none,26,stores,rent,1,"unskilled, resident",3 or more,no,no,good,18 to 29
+no checking account,21,no credits or all paid,furniture,2606,unknown or none,2,4,"female not single, or male single",none,4,car or other,28,none,for free,1,manager or highly qualified,0 to 2,yes,no,good,18 to 29
+200 DM or more,54,delays before,new car,9436,1000 DM or more,3,2,"male, married or widowed",none,2,car or other,39,none,rent,1,"unskilled, resident",3 or more,no,no,good,30 to 39
+200 DM or more,12,all paid at this bank,furniture,930,1000 DM or more,5,4,"male, married or widowed",none,4,unknown or none,65,none,rent,4,skilled,0 to 2,no,no,good,50 and over
+200 DM or more,48,all paid at this bank,new car,2751,1000 DM or more,5,4,"male, married or widowed",none,3,savings or life insurance,38,none,rent,2,skilled,3 or more,yes,no,good,30 to 39
+200 DM or more,6,all paid at this bank,other,250,500 to 1000 DM,3,2,"female not single, or male single",none,2,unknown or none,41,bank,rent,2,"unskilled, resident",0 to 2,no,no,good,40 to 49
+below 0 DM,24,no credits or all paid,other,1201,unknown or none,2,4,"male, married or widowed",none,1,car or other,26,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+no checking account,6,no credits or all paid,other,662,unknown or none,2,3,"male, married or widowed",none,4,unknown or none,41,none,rent,1,"unskilled, resident",3 or more,yes,no,good,40 to 49
+200 DM or more,15,no credits or all paid,new car,1300,1000 DM or more,5,4,"male, married or widowed",none,4,real estate,45,bank,own,1,skilled,3 or more,no,no,good,40 to 49
+200 DM or more,24,critical account,retraining,1559,unknown or none,4,4,"male, married or widowed",none,4,savings or life insurance,40,bank,rent,1,skilled,0 to 2,yes,no,good,40 to 49
+0 to 200 DM,12,no credits or all paid,furniture,3016,unknown or none,3,3,"female, single",none,1,savings or life insurance,24,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,15,all paid at this bank,furniture,1360,unknown or none,3,4,"male, married or widowed",none,2,car or other,31,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,6,delays before,other,1204,below 100 DM,3,4,"male, married or widowed",none,1,real estate,35,bank,for free,1,skilled,0 to 2,no,yes,good,30 to 39
+200 DM or more,10,no credits or all paid,other,1597,100 to 500 DM,3,3,"male, married or widowed",none,2,real estate,40,none,for free,1,"unskilled, resident",3 or more,no,yes,good,40 to 49
+200 DM or more,12,no credits or all paid,furniture,2073,below 100 DM,3,4,"female not single, or male single",co-applicant,2,unknown or none,28,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,11,no credits or all paid,retraining,2142,500 to 1000 DM,5,1,"male, divorced or separated",none,2,unknown or none,28,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+no checking account,10,all paid at this bank,used car,2132,1000 DM or more,2,2,"female not single, or male single",co-applicant,3,unknown or none,27,none,for free,2,skilled,0 to 2,no,yes,good,18 to 29
+200 DM or more,10,no credits or all paid,other,1546,unknown or none,3,3,"male, married or widowed",none,2,unknown or none,31,none,rent,1,"unskilled, resident",3 or more,no,yes,good,30 to 39
+200 DM or more,24,all paid at this bank,other,1287,500 to 1000 DM,5,4,"female not single, or male single",none,4,unknown or none,37,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,10,no credits or all paid,other,1418,below 100 DM,3,3,"male, married or widowed",none,2,unknown or none,35,none,for free,1,"unskilled, resident",0 to 2,no,yes,good,30 to 39
+0 to 200 DM,6,all paid at this bank,other,1343,unknown or none,5,1,"male, married or widowed",none,4,unknown or none,46,none,rent,2,skilled,3 or more,no,yes,good,40 to 49
+200 DM or more,18,no credits or all paid,other,2662,1000 DM or more,4,4,"male, married or widowed",none,3,car or other,32,none,rent,1,skilled,0 to 2,no,yes,good,30 to 39
+200 DM or more,18,all paid at this bank,furniture,6070,unknown or none,5,3,"male, married or widowed",none,4,savings or life insurance,33,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,all paid at this bank,repairs,1927,1000 DM or more,3,3,"female not single, or male single",none,2,savings or life insurance,33,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,18,all paid at this bank,furniture,2404,unknown or none,3,2,"female not single, or male single",none,2,savings or life insurance,26,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,6,all paid at this bank,furniture,1554,unknown or none,4,1,"female not single, or male single",none,2,savings or life insurance,24,none,for free,2,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,22,no credits or all paid,other,1283,1000 DM or more,4,4,"female not single, or male single",none,4,car or other,25,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,24,paid duly so far,other,717,1000 DM or more,5,4,"female, single",none,4,savings or life insurance,54,none,rent,2,skilled,0 to 2,yes,no,good,50 and over
+no checking account,24,no credits or all paid,used car,1747,unknown or none,2,4,"male, married or widowed",co-applicant,1,car or other,24,none,rent,1,"unskilled, resident",0 to 2,no,yes,good,18 to 29
+no checking account,9,all paid at this bank,appliances,1288,below 100 DM,5,3,"male, married or widowed",guarantor,4,unknown or none,48,none,rent,2,skilled,3 or more,no,yes,good,40 to 49
+no checking account,10,all paid at this bank,other,1038,unknown or none,4,4,"male, married or widowed",co-applicant,3,car or other,49,none,rent,2,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,10,no credits or all paid,new car,2848,below 100 DM,3,1,"male, married or widowed",co-applicant,2,unknown or none,32,none,rent,1,skilled,3 or more,no,no,good,30 to 39
+200 DM or more,12,no credits or all paid,new car,1413,500 to 1000 DM,4,3,"male, married or widowed",none,2,car or other,55,none,rent,1,skilled,0 to 2,no,yes,good,50 and over
+200 DM or more,30,all paid at this bank,furniture,3077,1000 DM or more,5,3,"male, married or widowed",none,2,savings or life insurance,40,none,rent,2,skilled,3 or more,yes,no,good,40 to 49
+no checking account,24,critical account,new car,3632,unknown or none,3,1,"female not single, or male single",guarantor,4,savings or life insurance,22,bank,for free,1,skilled,0 to 2,no,yes,good,18 to 29
+200 DM or more,18,all paid at this bank,new car,3229,1000 DM or more,1,2,"male, married or widowed",none,4,real estate,38,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,9,no credits or all paid,other,3577,below 100 DM,3,1,"male, married or widowed",guarantor,2,unknown or none,26,none,for free,1,skilled,3 or more,no,yes,good,18 to 29
+200 DM or more,12,all paid at this bank,other,682,below 100 DM,4,4,"female not single, or male single",none,3,savings or life insurance,51,none,rent,2,skilled,0 to 2,yes,no,good,50 and over
+200 DM or more,10,no credits or all paid,furniture,1924,unknown or none,3,1,"male, married or widowed",none,4,car or other,38,none,rent,1,skilled,0 to 2,yes,yes,good,30 to 39
+200 DM or more,10,no credits or all paid,repairs,727,100 to 500 DM,5,4,"male, married or widowed",none,4,real estate,46,none,own,1,skilled,0 to 2,yes,no,good,40 to 49
+0 to 200 DM,10,all paid at this bank,other,781,unknown or none,5,4,"male, married or widowed",none,4,real estate,63,none,own,2,skilled,0 to 2,yes,no,good,50 and over
+no checking account,12,all paid at this bank,other,2121,unknown or none,3,4,"male, married or widowed",none,2,car or other,30,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,12,all paid at this bank,repairs,701,unknown or none,3,4,"male, married or widowed",none,2,savings or life insurance,32,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,10,all paid at this bank,used car,2069,1000 DM or more,3,2,"female, single",none,1,savings or life insurance,26,none,rent,2,skilled,0 to 2,no,yes,good,18 to 29
+200 DM or more,24,no credits or all paid,other,1525,500 to 1000 DM,4,4,"female not single, or male single",none,3,savings or life insurance,34,none,rent,1,skilled,3 or more,yes,no,good,30 to 39
+200 DM or more,48,all paid at this bank,retraining,7629,1000 DM or more,5,4,"male, divorced or separated",none,2,savings or life insurance,46,bank,rent,2,manager or highly qualified,3 or more,no,no,good,40 to 49
+no checking account,12,all paid at this bank,other,3499,unknown or none,3,3,"female not single, or male single",co-applicant,2,unknown or none,29,none,rent,2,skilled,0 to 2,no,no,bad,18 to 29
+200 DM or more,6,no credits or all paid,furniture,1346,below 100 DM,5,2,"male, married or widowed",none,4,real estate,42,bank,own,1,skilled,3 or more,yes,no,good,40 to 49
+200 DM or more,36,all paid at this bank,new car,10477,1000 DM or more,5,2,"male, married or widowed",none,4,real estate,42,none,own,2,skilled,0 to 2,no,no,good,40 to 49
+no checking account,24,no credits or all paid,new car,2924,unknown or none,3,3,"male, married or widowed",guarantor,4,real estate,63,bank,rent,1,skilled,3 or more,yes,no,good,50 and over
+200 DM or more,10,all paid at this bank,other,1231,unknown or none,5,3,"male, married or widowed",none,4,unknown or none,32,none,rent,2,"unskilled, resident",3 or more,no,yes,good,30 to 39
+0 to 200 DM,18,no credits or all paid,other,1961,unknown or none,5,3,"female not single, or male single",none,2,savings or life insurance,23,none,rent,1,manager or highly qualified,0 to 2,no,no,good,18 to 29
+200 DM or more,15,all paid at this bank,other,5045,1000 DM or more,5,1,"female not single, or male single",none,4,savings or life insurance,59,none,rent,1,skilled,0 to 2,yes,no,good,50 and over
+200 DM or more,12,all paid at this bank,other,1255,unknown or none,5,4,"male, married or widowed",none,4,unknown or none,61,none,rent,2,"unskilled, resident",0 to 2,no,no,good,50 and over
+no checking account,12,no credits or all paid,used car,1858,unknown or none,2,4,"female not single, or male single",none,1,savings or life insurance,22,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,6,all paid at this bank,used car,1221,1000 DM or more,3,1,"female, single",none,2,car or other,27,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,9,no credits or all paid,used car,1388,unknown or none,3,4,"female not single, or male single",none,2,unknown or none,26,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,12,no credits or all paid,furniture,2279,1000 DM or more,3,4,"male, married or widowed",none,4,real estate,37,none,own,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,12,delays before,used car,2759,unknown or none,5,2,"male, married or widowed",none,4,car or other,34,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+0 to 200 DM,24,no credits or all paid,furniture,1258,100 to 500 DM,3,3,"female not single, or male single",none,3,savings or life insurance,57,none,rent,1,"unskilled, resident",0 to 2,no,no,good,50 and over
+below 0 DM,12,delays before,vacation,1410,unknown or none,3,2,"male, married or widowed",none,2,unknown or none,31,none,rent,1,"unskilled, resident",0 to 2,yes,no,good,30 to 39
+no checking account,15,no credits or all paid,other,1403,unknown or none,3,2,"female not single, or male single",none,4,savings or life insurance,28,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+no checking account,24,no credits or all paid,used car,3021,unknown or none,3,2,"male, divorced or separated",none,2,unknown or none,24,none,for free,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+no checking account,24,no credits or all paid,retraining,6568,unknown or none,3,2,"female, single",none,2,savings or life insurance,21,stores,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,24,all paid at this bank,furniture,2578,500 to 1000 DM,5,2,"male, married or widowed",none,2,savings or life insurance,34,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+below 0 DM,24,all paid at this bank,new car,7758,500 to 1000 DM,5,2,"female not single, or male single",none,4,real estate,29,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+no checking account,6,no credits or all paid,radio or television,343,unknown or none,2,4,"female not single, or male single",none,1,unknown or none,27,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,21,paid duly so far,used car,1591,below 100 DM,4,4,"male, married or widowed",none,3,unknown or none,34,none,rent,2,manager or highly qualified,0 to 2,no,no,good,30 to 39
+no checking account,27,no credits or all paid,furniture,3416,unknown or none,3,3,"male, married or widowed",none,2,savings or life insurance,27,none,rent,1,manager or highly qualified,0 to 2,no,no,good,18 to 29
+no checking account,12,delays before,appliances,1108,unknown or none,4,4,"male, married or widowed",none,3,unknown or none,28,none,rent,2,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,27,paid duly so far,new car,5965,unknown or none,5,1,"male, married or widowed",none,2,savings or life insurance,30,none,rent,2,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+below 0 DM,15,no credits or all paid,appliances,1514,below 100 DM,3,4,"male, married or widowed",guarantor,2,unknown or none,22,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,30,all paid at this bank,furniture,6742,1000 DM or more,4,2,"male, married or widowed",none,3,car or other,36,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+no checking account,18,no credits or all paid,used car,3650,unknown or none,2,1,"female not single, or male single",none,4,savings or life insurance,22,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+no checking account,21,no credits or all paid,used car,3599,unknown or none,4,1,"female not single, or male single",none,4,savings or life insurance,26,none,for free,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,60,all paid at this bank,other,13756,1000 DM or more,5,2,"male, married or widowed",none,4,real estate,63,bank,own,1,manager or highly qualified,0 to 2,yes,no,good,50 and over
+below 0 DM,9,no credits or all paid,other,276,unknown or none,3,4,"female, single",none,4,unknown or none,22,none,for free,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,42,all paid at this bank,used car,4041,100 to 500 DM,3,4,"male, married or widowed",none,4,unknown or none,36,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+below 0 DM,9,no credits or all paid,furniture,458,unknown or none,3,4,"male, married or widowed",none,3,unknown or none,24,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,9,no credits or all paid,used car,918,unknown or none,3,4,"female not single, or male single",none,1,car or other,30,none,rent,1,skilled,0 to 2,no,no,bad,30 to 39
+200 DM or more,24,no credits or all paid,other,7393,unknown or none,3,1,"male, married or widowed",none,4,car or other,43,none,rent,1,"unskilled, resident",3 or more,no,no,good,40 to 49
+0 to 200 DM,10,no credits or all paid,radio or television,1225,unknown or none,3,2,"male, married or widowed",none,2,savings or life insurance,37,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+no checking account,24,no credits or all paid,new car,2812,1000 DM or more,5,2,"female not single, or male single",none,4,unknown or none,26,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,15,no credits or all paid,new car,3029,unknown or none,4,2,"male, married or widowed",none,2,savings or life insurance,33,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+0 to 200 DM,12,all paid at this bank,other,1480,100 to 500 DM,1,2,"male, married or widowed",none,4,real estate,66,bank,own,3,"unskilled, non-resident",0 to 2,no,no,good,50 and over
+0 to 200 DM,6,all paid at this bank,repairs,1047,unknown or none,3,2,"female not single, or male single",none,4,car or other,50,none,rent,1,"unskilled, resident",0 to 2,no,no,good,50 and over
+200 DM or more,15,all paid at this bank,furniture,1471,unknown or none,3,4,"male, married or widowed",none,4,real estate,35,none,own,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,no credits or all paid,used car,5511,below 100 DM,3,4,"male, married or widowed",none,1,savings or life insurance,25,stores,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,9,no credits or all paid,furniture,1206,unknown or none,5,4,"female not single, or male single",none,4,unknown or none,25,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,24,paid duly so far,furniture,6403,unknown or none,2,1,"male, married or widowed",none,2,savings or life insurance,33,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,12,no credits or all paid,furniture,707,unknown or none,3,4,"male, married or widowed",none,2,unknown or none,30,bank,rent,2,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,12,paid duly so far,new car,1503,unknown or none,3,4,"female, single",none,4,unknown or none,41,none,for free,1,skilled,0 to 2,no,no,good,40 to 49
+below 0 DM,12,no credits or all paid,other,6078,unknown or none,4,2,"male, married or widowed",none,2,savings or life insurance,32,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+below 0 DM,27,no credits or all paid,retraining,2528,unknown or none,2,4,"female not single, or male single",none,1,car or other,32,none,rent,1,skilled,3 or more,yes,no,good,30 to 39
+below 0 DM,12,no credits or all paid,retraining,1037,below 100 DM,4,3,"male, married or widowed",none,4,unknown or none,39,none,rent,1,"unskilled, resident",0 to 2,no,no,good,30 to 39
+no checking account,6,no credits or all paid,new car,1352,100 to 500 DM,1,1,"female not single, or male single",none,2,car or other,23,none,for free,1,"unskilled, non-resident",0 to 2,yes,no,good,18 to 29
+200 DM or more,24,no credits or all paid,furniture,3181,unknown or none,2,4,"female not single, or male single",none,4,car or other,26,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,18,no credits or all paid,furniture,4594,unknown or none,2,3,"male, married or widowed",none,2,savings or life insurance,32,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+below 0 DM,48,no credits or all paid,business,5381,1000 DM or more,1,3,"male, married or widowed",none,4,real estate,40,bank,own,1,"unskilled, non-resident",0 to 2,yes,no,good,40 to 49
+200 DM or more,15,no credits or all paid,new car,4657,unknown or none,3,3,"male, married or widowed",none,2,savings or life insurance,30,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+below 0 DM,9,no credits or all paid,retraining,1391,unknown or none,3,2,"female, single",none,1,unknown or none,27,bank,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+below 0 DM,18,no credits or all paid,retraining,1913,500 to 1000 DM,2,3,"female, single",none,3,unknown or none,36,bank,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,42,no credits or all paid,furniture,7166,1000 DM or more,4,2,"female, single",none,4,car or other,29,none,for free,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,13,no credits or all paid,furniture,1409,below 100 DM,1,2,"female not single, or male single",none,4,unknown or none,64,none,rent,1,skilled,0 to 2,no,no,good,50 and over
+200 DM or more,24,paid duly so far,retraining,2978,1000 DM or more,3,4,"male, married or widowed",none,4,unknown or none,32,none,rent,2,skilled,3 or more,yes,no,good,30 to 39
+200 DM or more,12,all paid at this bank,furniture,976,1000 DM or more,5,4,"male, married or widowed",none,4,savings or life insurance,35,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,24,paid duly so far,retraining,2375,100 to 500 DM,3,4,"male, married or widowed",none,2,savings or life insurance,44,none,rent,2,skilled,3 or more,yes,no,good,40 to 49
+200 DM or more,12,all paid at this bank,furniture,522,100 to 500 DM,5,4,"male, married or widowed",none,4,car or other,42,none,rent,2,skilled,3 or more,yes,no,good,40 to 49
+200 DM or more,28,all paid at this bank,furniture,2743,unknown or none,5,4,"male, married or widowed",none,2,savings or life insurance,29,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,11,all paid at this bank,furniture,1154,below 100 DM,1,4,"female not single, or male single",none,4,unknown or none,57,none,rent,3,"unskilled, resident",0 to 2,no,no,good,50 and over
+200 DM or more,24,all paid at this bank,new car,5804,500 to 1000 DM,3,4,"male, married or widowed",none,2,unknown or none,27,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,18,all paid at this bank,furniture,1169,1000 DM or more,3,4,"male, married or widowed",none,3,car or other,29,none,rent,2,skilled,0 to 2,yes,no,good,18 to 29
+no checking account,15,all paid at this bank,used car,1478,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,44,none,rent,2,skilled,3 or more,yes,no,good,40 to 49
+200 DM or more,12,no credits or all paid,furniture,776,unknown or none,3,4,"female, single",none,2,unknown or none,28,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,11,all paid at this bank,other,1322,500 to 1000 DM,3,4,"female not single, or male single",none,4,savings or life insurance,40,none,rent,2,skilled,0 to 2,no,no,good,40 to 49
+below 0 DM,16,all paid at this bank,other,1175,unknown or none,1,2,"male, married or widowed",none,3,savings or life insurance,68,none,own,3,"unskilled, non-resident",0 to 2,yes,no,good,50 and over
+200 DM or more,12,no credits or all paid,other,2133,1000 DM or more,5,4,"female not single, or male single",none,4,real estate,52,none,own,1,manager or highly qualified,0 to 2,yes,no,good,50 and over
+200 DM or more,15,all paid at this bank,furniture,1829,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,46,none,rent,2,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,12,all paid at this bank,furniture,717,unknown or none,5,4,"male, married or widowed",none,4,unknown or none,52,none,rent,3,skilled,0 to 2,no,no,good,50 and over
+below 0 DM,39,paid duly so far,repairs,11760,below 100 DM,4,2,"male, married or widowed",none,3,real estate,32,none,for free,1,skilled,0 to 2,yes,no,good,30 to 39
+below 0 DM,9,all paid at this bank,repairs,1501,unknown or none,5,2,"female not single, or male single",none,3,savings or life insurance,34,none,rent,2,manager or highly qualified,0 to 2,yes,no,bad,30 to 39
+no checking account,12,no credits or all paid,repairs,1200,1000 DM or more,3,4,"female not single, or male single",none,4,car or other,23,bank,for free,1,skilled,0 to 2,yes,no,good,18 to 29
+below 0 DM,9,no credits or all paid,other,3195,1000 DM or more,3,1,"female not single, or male single",none,2,unknown or none,33,none,rent,1,"unskilled, resident",0 to 2,no,no,good,30 to 39
+200 DM or more,30,all paid at this bank,furniture,4530,unknown or none,4,4,"female not single, or male single",none,4,savings or life insurance,26,none,for free,1,manager or highly qualified,0 to 2,yes,no,good,18 to 29
+200 DM or more,12,paid duly so far,appliances,1555,500 to 1000 DM,5,4,"male, married or widowed",none,4,real estate,55,none,own,2,skilled,3 or more,no,no,bad,50 and over
+below 0 DM,15,all paid at this bank,retraining,2326,100 to 500 DM,3,2,"male, married or widowed",none,4,savings or life insurance,27,bank,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,18,all paid at this bank,retraining,1887,1000 DM or more,3,4,"female, single",none,4,unknown or none,28,bank,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,12,all paid at this bank,retraining,1264,1000 DM or more,5,4,"male, married or widowed",none,4,real estate,57,none,for free,1,"unskilled, resident",0 to 2,no,no,good,50 and over
+200 DM or more,7,paid duly so far,furniture,846,1000 DM or more,5,3,"male, married or widowed",none,4,real estate,36,none,own,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,15,all paid at this bank,repairs,1532,below 100 DM,3,4,"female not single, or male single",none,3,savings or life insurance,31,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,6,paid duly so far,furniture,935,unknown or none,3,3,"female not single, or male single",none,2,unknown or none,24,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+no checking account,27,all paid at this bank,retraining,2442,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,43,stores,rent,4,manager or highly qualified,3 or more,yes,no,good,40 to 49
+below 0 DM,18,all paid at this bank,retraining,3590,unknown or none,1,3,"female, single",none,3,savings or life insurance,40,none,rent,3,"unskilled, non-resident",3 or more,yes,no,good,40 to 49
+200 DM or more,21,all paid at this bank,used car,2288,unknown or none,2,4,"female not single, or male single",none,4,car or other,23,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,27,paid duly so far,retraining,5117,unknown or none,4,3,"male, married or widowed",none,4,savings or life insurance,26,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+no checking account,39,all paid at this bank,used car,14179,1000 DM or more,4,4,"male, married or widowed",none,4,car or other,30,none,rent,2,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,15,no credits or all paid,furniture,1386,1000 DM or more,3,4,"female, single",none,2,unknown or none,40,none,for free,1,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,12,all paid at this bank,furniture,618,unknown or none,5,4,"male, married or widowed",none,4,unknown or none,56,none,rent,1,skilled,0 to 2,no,no,good,50 and over
+200 DM or more,12,no credits or all paid,used car,1574,unknown or none,3,4,"male, married or widowed",none,2,unknown or none,50,none,rent,1,skilled,0 to 2,no,no,good,50 and over
+200 DM or more,6,all paid at this bank,furniture,700,1000 DM or more,5,4,"male, married or widowed",none,4,real estate,36,none,own,2,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,12,no credits or all paid,furniture,886,1000 DM or more,3,4,"female not single, or male single",none,2,savings or life insurance,21,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,36,no credits or all paid,new car,4686,unknown or none,3,2,"male, married or widowed",none,2,real estate,32,none,own,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+below 0 DM,9,no credits or all paid,furniture,790,100 to 500 DM,3,4,"female not single, or male single",none,3,unknown or none,66,none,rent,1,"unskilled, resident",0 to 2,no,no,good,50 and over
+below 0 DM,12,no credits or all paid,furniture,766,100 to 500 DM,3,4,"male, married or widowed",none,3,unknown or none,66,none,rent,1,"unskilled, resident",0 to 2,no,no,bad,50 and over
+no checking account,20,no credits or all paid,used car,2212,1000 DM or more,4,4,"male, married or widowed",none,4,savings or life insurance,39,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+below 0 DM,10,no credits or all paid,other,7308,unknown or none,1,2,"male, married or widowed",none,4,real estate,70,bank,own,1,manager or highly qualified,0 to 2,yes,no,good,50 and over
+below 0 DM,24,all paid at this bank,repairs,5743,unknown or none,2,2,"female not single, or male single",none,4,real estate,24,none,own,2,skilled,0 to 2,yes,no,good,18 to 29
+no checking account,14,no credits or all paid,other,3973,unknown or none,1,1,"male, married or widowed",none,4,real estate,22,none,own,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,60,paid duly so far,furniture,7418,1000 DM or more,3,1,"male, married or widowed",none,1,unknown or none,27,none,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+below 0 DM,20,paid duly so far,business,2629,unknown or none,3,2,"male, married or widowed",none,3,savings or life insurance,29,bank,rent,2,skilled,0 to 2,yes,no,good,18 to 29
+below 0 DM,18,no credits or all paid,retraining,1941,500 to 1000 DM,3,4,"male, married or widowed",none,2,car or other,35,none,rent,1,"unskilled, resident",0 to 2,yes,no,good,30 to 39
+below 0 DM,24,paid duly so far,used car,2333,1000 DM or more,2,4,"male, married or widowed",none,2,car or other,29,bank,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,12,no credits or all paid,new car,2445,1000 DM or more,2,2,"female, single",none,4,savings or life insurance,26,none,for free,1,skilled,0 to 2,yes,no,good,18 to 29
+below 0 DM,20,no credits or all paid,new car,6468,1000 DM or more,1,1,"male, divorced or separated",none,4,unknown or none,60,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,50 and over
+below 0 DM,18,all paid at this bank,used car,7374,unknown or none,1,4,"male, married or widowed",none,4,car or other,40,stores,rent,2,manager or highly qualified,0 to 2,yes,no,good,40 to 49
+200 DM or more,15,no credits or all paid,new car,3812,below 100 DM,2,1,"female not single, or male single",none,4,savings or life insurance,23,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+no checking account,28,no credits or all paid,other,4006,unknown or none,3,3,"male, married or widowed",none,2,savings or life insurance,45,none,rent,1,"unskilled, resident",0 to 2,no,no,bad,40 to 49
+below 0 DM,12,no credits or all paid,other,7472,1000 DM or more,1,1,"female not single, or male single",none,2,unknown or none,24,none,for free,1,"unskilled, non-resident",0 to 2,no,no,good,18 to 29
+0 to 200 DM,12,no credits or all paid,used car,1424,1000 DM or more,5,3,"female not single, or male single",none,4,unknown or none,55,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,50 and over
+below 0 DM,12,no credits or all paid,new car,2028,1000 DM or more,3,4,"male, married or widowed",none,2,savings or life insurance,30,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,15,no credits or all paid,other,5324,100 to 500 DM,5,1,"female not single, or male single",none,4,real estate,35,none,own,1,skilled,0 to 2,no,no,good,30 to 39
+below 0 DM,36,no credits or all paid,furniture,2323,unknown or none,4,4,"male, married or widowed",none,4,savings or life insurance,24,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,12,no credits or all paid,repairs,1393,unknown or none,5,4,"male, married or widowed",none,4,car or other,47,bank,rent,3,skilled,3 or more,yes,no,good,40 to 49
+200 DM or more,18,no credits or all paid,used car,1984,unknown or none,3,4,"male, married or widowed",none,4,real estate,47,bank,own,2,skilled,0 to 2,no,no,good,40 to 49
+200 DM or more,24,no credits or all paid,furniture,999,1000 DM or more,5,4,"male, married or widowed",none,2,savings or life insurance,25,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,36,no credits or all paid,retraining,7409,1000 DM or more,5,3,"male, married or widowed",none,2,car or other,37,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,15,no credits or all paid,used car,2186,1000 DM or more,4,1,"female not single, or male single",none,4,unknown or none,33,bank,for free,1,"unskilled, resident",0 to 2,no,no,good,30 to 39
+0 to 200 DM,36,no credits or all paid,furniture,4473,unknown or none,5,4,"male, married or widowed",none,2,savings or life insurance,31,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,24,no credits or all paid,vacation,937,unknown or none,2,4,"female, single",none,3,savings or life insurance,27,none,rent,2,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,18,no credits or all paid,used car,3422,unknown or none,5,4,"male, married or widowed",none,4,car or other,47,bank,rent,3,skilled,3 or more,yes,no,good,40 to 49
+200 DM or more,24,no credits or all paid,furniture,3105,1000 DM or more,2,4,"male, married or widowed",none,2,savings or life insurance,25,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,12,all paid at this bank,repairs,2748,unknown or none,5,2,"female not single, or male single",none,4,real estate,57,bank,own,3,"unskilled, resident",0 to 2,no,no,good,50 and over
+below 0 DM,18,no credits or all paid,appliances,3872,unknown or none,1,2,"female not single, or male single",none,4,savings or life insurance,67,none,rent,1,skilled,0 to 2,yes,no,good,50 and over
+200 DM or more,27,no credits or all paid,appliances,5190,1000 DM or more,5,4,"male, married or widowed",none,4,car or other,48,none,rent,4,skilled,3 or more,yes,no,good,40 to 49
+below 0 DM,18,no credits or all paid,used car,3001,unknown or none,4,2,"female not single, or male single",none,4,unknown or none,40,none,for free,1,skilled,0 to 2,no,no,good,40 to 49
+200 DM or more,24,paid duly so far,retraining,3863,unknown or none,3,1,"male, married or widowed",none,2,real estate,32,none,own,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,12,all paid at this bank,used car,5801,1000 DM or more,5,2,"male, married or widowed",none,4,car or other,49,none,for free,1,skilled,0 to 2,yes,yes,good,40 to 49
+200 DM or more,12,all paid at this bank,used car,1592,500 to 1000 DM,4,3,"female not single, or male single",none,2,car or other,35,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,12,all paid at this bank,retraining,1185,unknown or none,3,3,"female not single, or male single",none,2,unknown or none,27,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,18,all paid at this bank,used car,3780,unknown or none,2,3,"male, divorced or separated",none,2,savings or life insurance,35,none,rent,2,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+below 0 DM,18,all paid at this bank,used car,3612,unknown or none,5,3,"female not single, or male single",none,4,car or other,37,none,rent,1,skilled,0 to 2,yes,yes,good,30 to 39
+200 DM or more,12,no credits or all paid,retraining,1076,unknown or none,3,2,"female, single",none,2,unknown or none,26,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,12,no credits or all paid,other,3527,1000 DM or more,2,2,"male, married or widowed",none,3,car or other,45,none,rent,1,manager or highly qualified,3 or more,yes,no,good,40 to 49
+200 DM or more,18,no credits or all paid,furniture,2051,unknown or none,2,4,"male, married or widowed",none,1,unknown or none,33,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,12,all paid at this bank,used car,3331,unknown or none,5,2,"male, married or widowed",none,4,car or other,42,stores,rent,1,skilled,0 to 2,no,no,good,40 to 49
+no checking account,18,delays before,retraining,3104,unknown or none,4,3,"male, married or widowed",none,1,car or other,31,bank,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,all paid at this bank,furniture,2611,unknown or none,5,4,"female, single",co-applicant,3,unknown or none,46,none,rent,2,skilled,0 to 2,no,no,good,40 to 49
+no checking account,12,all paid at this bank,new car,1409,unknown or none,5,4,"male, married or widowed",none,3,unknown or none,54,none,rent,1,skilled,0 to 2,no,no,good,50 and over
+200 DM or more,24,no credits or all paid,furniture,1311,below 100 DM,4,4,"female, single",none,3,car or other,26,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,6,no credits or all paid,furniture,2108,unknown or none,4,2,"female, single",none,2,unknown or none,29,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,24,all paid at this bank,new car,4042,1000 DM or more,4,3,"male, married or widowed",none,4,car or other,43,none,rent,2,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,12,all paid at this bank,other,926,unknown or none,1,1,"female not single, or male single",none,2,car or other,38,none,rent,1,"unskilled, non-resident",0 to 2,no,no,good,30 to 39
+no checking account,12,no credits or all paid,furniture,1680,100 to 500 DM,5,3,"female, single",none,1,unknown or none,35,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,24,no credits or all paid,other,1249,unknown or none,2,4,"female, single",none,2,unknown or none,28,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,24,all paid at this bank,other,2463,below 100 DM,4,4,"female, single",none,3,car or other,27,none,rent,2,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,6,no credits or all paid,furniture,1595,unknown or none,4,3,"male, married or widowed",none,2,car or other,51,none,rent,1,skilled,3 or more,no,no,good,50 and over
+200 DM or more,24,all paid at this bank,appliances,2058,unknown or none,3,4,"male, divorced or separated",none,2,unknown or none,33,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,no credits or all paid,new car,7814,unknown or none,4,3,"male, married or widowed",none,3,savings or life insurance,38,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,6,all paid at this bank,furniture,1740,unknown or none,5,2,"female, single",none,2,unknown or none,30,none,for free,2,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,12,all paid at this bank,furniture,1240,1000 DM or more,5,4,"female not single, or male single",none,2,unknown or none,38,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,all paid at this bank,new car,6842,1000 DM or more,3,2,"male, married or widowed",none,4,car or other,46,none,rent,2,manager or highly qualified,3 or more,yes,no,good,40 to 49
+200 DM or more,24,all paid at this bank,used car,5150,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,33,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+no checking account,6,no credits or all paid,other,1203,below 100 DM,5,3,"male, married or widowed",none,2,car or other,43,none,rent,1,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,6,all paid at this bank,other,2080,100 to 500 DM,3,1,"female, single",none,2,savings or life insurance,24,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,6,no credits or all paid,repairs,1538,unknown or none,2,1,"female not single, or male single",none,2,real estate,56,none,rent,1,skilled,0 to 2,no,no,good,50 and over
+below 0 DM,24,all paid at this bank,other,3878,below 100 DM,2,4,"male, divorced or separated",none,2,savings or life insurance,37,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+below 0 DM,30,no credits or all paid,used car,3832,unknown or none,2,2,"female, single",none,1,car or other,22,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,15,no credits or all paid,other,3186,500 to 1000 DM,4,2,"female not single, or male single",none,3,savings or life insurance,20,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,24,no credits or all paid,furniture,2896,below 100 DM,2,2,"male, married or widowed",none,1,savings or life insurance,29,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,24,paid duly so far,retraining,6967,below 100 DM,4,4,"male, married or widowed",none,4,savings or life insurance,36,none,for free,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,36,no credits or all paid,repairs,1819,unknown or none,3,4,"male, married or widowed",none,4,real estate,37,stores,own,1,skilled,0 to 2,yes,no,bad,30 to 39
+200 DM or more,24,no credits or all paid,furniture,5943,1000 DM or more,2,1,"female not single, or male single",none,1,savings or life insurance,44,none,rent,2,skilled,0 to 2,yes,no,bad,40 to 49
+200 DM or more,36,all paid at this bank,used car,7127,unknown or none,2,2,"female not single, or male single",none,4,car or other,23,none,for free,2,skilled,0 to 2,yes,no,bad,18 to 29
+200 DM or more,36,no credits or all paid,used car,3349,unknown or none,3,4,"female not single, or male single",none,2,savings or life insurance,28,none,rent,1,manager or highly qualified,0 to 2,yes,no,bad,18 to 29
+200 DM or more,36,no credits or all paid,used car,10974,unknown or none,1,4,"female not single, or male single",none,2,savings or life insurance,26,none,rent,2,manager or highly qualified,0 to 2,yes,no,bad,18 to 29
+200 DM or more,6,no credits or all paid,furniture,518,unknown or none,3,3,"female not single, or male single",none,1,unknown or none,29,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,18,no credits or all paid,furniture,1126,1000 DM or more,2,4,"female not single, or male single",none,2,unknown or none,21,none,for free,1,skilled,0 to 2,yes,no,good,18 to 29
+below 0 DM,12,all paid at this bank,new car,1860,unknown or none,1,4,"male, married or widowed",none,2,savings or life insurance,34,none,rent,2,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,36,all paid at this bank,furniture,9566,unknown or none,3,2,"female not single, or male single",none,2,savings or life insurance,31,stores,rent,2,skilled,0 to 2,no,no,good,30 to 39
+no checking account,12,no credits or all paid,furniture,701,unknown or none,3,4,"female, single",none,2,unknown or none,40,none,rent,1,"unskilled, resident",0 to 2,no,no,good,40 to 49
+below 0 DM,12,no credits or all paid,furniture,2930,unknown or none,4,2,"female not single, or male single",none,1,unknown or none,27,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,18,no credits or all paid,furniture,1505,unknown or none,3,4,"male, married or widowed",none,2,real estate,32,none,own,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,18,all paid at this bank,furniture,2238,unknown or none,3,2,"female not single, or male single",none,1,savings or life insurance,25,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,4,all paid at this bank,furniture,1503,unknown or none,4,2,"male, married or widowed",none,1,unknown or none,42,none,rent,2,"unskilled, resident",3 or more,no,no,good,40 to 49
+200 DM or more,24,all paid at this bank,new car,2197,1000 DM or more,4,4,"male, married or widowed",none,4,savings or life insurance,43,none,rent,2,skilled,3 or more,yes,no,good,40 to 49
+0 to 200 DM,12,no credits or all paid,furniture,1881,unknown or none,3,2,"female not single, or male single",none,2,savings or life insurance,44,none,for free,1,"unskilled, resident",0 to 2,yes,no,good,40 to 49
+no checking account,18,all paid at this bank,furniture,1880,unknown or none,4,4,"female, single",none,1,car or other,32,none,rent,2,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+no checking account,18,no credits or all paid,furniture,2389,unknown or none,2,4,"female not single, or male single",none,1,savings or life insurance,27,stores,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,24,no credits or all paid,furniture,1967,unknown or none,5,4,"female not single, or male single",none,4,savings or life insurance,20,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,4,all paid at this bank,other,3380,unknown or none,4,1,"female not single, or male single",none,1,unknown or none,37,none,rent,1,skilled,3 or more,no,no,good,30 to 39
+200 DM or more,4,all paid at this bank,other,1455,unknown or none,4,2,"male, married or widowed",none,1,unknown or none,42,none,rent,3,"unskilled, resident",3 or more,no,no,good,40 to 49
+200 DM or more,7,all paid at this bank,furniture,730,1000 DM or more,5,4,"male, married or widowed",none,2,car or other,46,none,for free,2,"unskilled, resident",0 to 2,yes,no,good,40 to 49
+below 0 DM,18,delays before,used car,3244,unknown or none,3,1,"female not single, or male single",none,4,savings or life insurance,33,bank,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+below 0 DM,9,no credits or all paid,furniture,1670,unknown or none,2,4,"female not single, or male single",none,2,savings or life insurance,22,none,rent,1,skilled,0 to 2,yes,no,bad,18 to 29
+below 0 DM,48,no credits or all paid,furniture,3979,1000 DM or more,4,4,"male, married or widowed",none,1,savings or life insurance,41,none,rent,2,skilled,3 or more,yes,no,good,40 to 49
+below 0 DM,12,no credits or all paid,used car,1922,unknown or none,3,4,"male, married or widowed",none,2,car or other,37,none,rent,1,"unskilled, resident",0 to 2,no,no,bad,30 to 39
+below 0 DM,18,all paid at this bank,used car,1295,unknown or none,2,4,"female not single, or male single",none,1,car or other,27,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,4,all paid at this bank,furniture,1544,unknown or none,4,2,"male, married or widowed",none,1,unknown or none,42,none,rent,3,"unskilled, resident",3 or more,no,no,good,40 to 49
+below 0 DM,8,no credits or all paid,retraining,907,unknown or none,2,3,"female, single",none,2,unknown or none,26,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+below 0 DM,30,no credits or all paid,furniture,1715,1000 DM or more,3,4,"female not single, or male single",none,1,savings or life insurance,26,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+0 to 200 DM,10,all paid at this bank,furniture,1347,1000 DM or more,4,4,"male, married or widowed",none,2,car or other,27,none,rent,2,skilled,0 to 2,yes,no,good,18 to 29
+below 0 DM,12,no credits or all paid,other,1007,500 to 1000 DM,3,4,"female, single",none,1,unknown or none,22,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,12,all paid at this bank,used car,1402,100 to 500 DM,4,3,"female not single, or male single",none,4,savings or life insurance,37,none,for free,1,skilled,0 to 2,yes,no,good,30 to 39
+below 0 DM,12,no credits or all paid,other,2002,unknown or none,4,3,"male, married or widowed",none,4,car or other,30,none,for free,1,skilled,3 or more,yes,no,good,30 to 39
+200 DM or more,12,all paid at this bank,repairs,2096,unknown or none,4,2,"male, married or widowed",none,3,unknown or none,49,none,rent,1,"unskilled, resident",3 or more,no,no,good,40 to 49
+200 DM or more,12,no credits or all paid,other,1101,unknown or none,3,3,"female, single",none,2,unknown or none,27,none,rent,2,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,10,no credits or all paid,vacation,894,1000 DM or more,4,4,"female not single, or male single",none,3,car or other,40,none,rent,1,skilled,0 to 2,yes,no,good,40 to 49
+below 0 DM,11,no credits or all paid,used car,1577,500 to 1000 DM,2,4,"female not single, or male single",none,1,unknown or none,20,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,33,paid duly so far,retraining,2764,unknown or none,3,2,"female not single, or male single",none,2,savings or life insurance,26,none,rent,2,skilled,0 to 2,yes,no,good,18 to 29
+below 0 DM,48,delays before,other,8358,100 to 500 DM,2,1,"female not single, or male single",none,1,savings or life insurance,30,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+0 to 200 DM,12,no credits or all paid,used car,1474,unknown or none,2,4,"female not single, or male single",none,1,car or other,33,bank,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,no credits or all paid,new car,5433,1000 DM or more,1,2,"female not single, or male single",none,4,car or other,26,none,for free,1,manager or highly qualified,0 to 2,yes,no,good,18 to 29
+below 0 DM,14,no credits or all paid,retraining,1410,100 to 500 DM,5,1,"female, single",none,2,unknown or none,35,none,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,20,all paid at this bank,other,3485,1000 DM or more,2,2,"male, divorced or separated",none,4,unknown or none,44,none,rent,2,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,18,all paid at this bank,new car,3850,unknown or none,4,3,"male, married or widowed",none,1,savings or life insurance,27,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,60,no credits or all paid,other,7408,below 100 DM,2,4,"female not single, or male single",none,2,car or other,24,none,rent,1,manager or highly qualified,0 to 2,no,no,bad,18 to 29
+0 to 200 DM,24,no credits or all paid,furniture,1377,below 100 DM,5,4,"female not single, or male single",none,2,real estate,47,none,own,1,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,30,paid duly so far,retraining,4272,below 100 DM,3,2,"male, married or widowed",none,2,car or other,26,none,rent,2,"unskilled, resident",0 to 2,no,no,good,18 to 29
+below 0 DM,24,paid duly so far,furniture,1553,below 100 DM,4,3,"female not single, or male single",none,2,car or other,23,none,for free,2,skilled,0 to 2,yes,no,good,18 to 29
+below 0 DM,36,paid duly so far,retraining,9857,below 100 DM,4,1,"male, married or widowed",none,3,car or other,31,none,rent,2,"unskilled, resident",3 or more,yes,no,good,30 to 39
+200 DM or more,6,all paid at this bank,other,362,below 100 DM,3,4,"female not single, or male single",none,4,savings or life insurance,52,none,rent,2,"unskilled, resident",0 to 2,no,no,good,50 and over
+200 DM or more,12,all paid at this bank,used car,1935,unknown or none,5,4,"male, married or widowed",none,4,unknown or none,43,none,rent,3,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,48,no credits or all paid,furniture,10222,1000 DM or more,4,4,"male, married or widowed",none,3,savings or life insurance,37,stores,rent,1,skilled,0 to 2,yes,no,good,30 to 39
+0 to 200 DM,12,no credits or all paid,other,1330,unknown or none,2,4,"male, married or widowed",none,1,unknown or none,26,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,36,no credits or all paid,repairs,9055,1000 DM or more,3,2,"male, married or widowed",none,4,real estate,35,none,own,1,"unskilled, resident",3 or more,yes,no,good,30 to 39
+below 0 DM,26,no credits or all paid,new car,7966,unknown or none,2,2,"male, married or widowed",none,3,savings or life insurance,30,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+below 0 DM,30,critical account,used car,3496,500 to 1000 DM,3,4,"male, married or widowed",none,2,savings or life insurance,34,stores,rent,1,skilled,3 or more,yes,no,good,30 to 39
+below 0 DM,36,no credits or all paid,new car,6948,unknown or none,3,2,"male, married or widowed",none,2,savings or life insurance,35,none,for free,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+below 0 DM,48,delays before,retraining,12204,1000 DM or more,3,2,"male, married or widowed",none,2,savings or life insurance,48,bank,rent,1,manager or highly qualified,0 to 2,yes,no,good,40 to 49
+no checking account,36,no credits or all paid,used car,3446,unknown or none,5,4,"male, married or widowed",none,2,savings or life insurance,42,none,rent,1,skilled,3 or more,no,no,bad,40 to 49
+no checking account,12,no credits or all paid,repairs,684,unknown or none,3,4,"male, married or widowed",none,4,savings or life insurance,40,none,for free,1,"unskilled, resident",3 or more,no,no,bad,40 to 49
+no checking account,33,all paid at this bank,used car,4281,100 to 500 DM,3,1,"female not single, or male single",none,4,savings or life insurance,23,none,rent,2,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,42,no credits or all paid,furniture,7174,1000 DM or more,4,4,"female not single, or male single",none,3,savings or life insurance,30,none,rent,1,manager or highly qualified,0 to 2,yes,no,bad,30 to 39
+no checking account,24,critical account,furniture,1546,unknown or none,4,4,"male, married or widowed",guarantor,4,savings or life insurance,24,bank,for free,1,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+no checking account,24,no credits or all paid,used car,2359,below 100 DM,1,1,"male, divorced or separated",none,1,car or other,33,none,rent,1,skilled,0 to 2,no,no,bad,30 to 39
+200 DM or more,24,no credits or all paid,furniture,3621,below 100 DM,5,2,"male, married or widowed",none,4,savings or life insurance,31,none,rent,2,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,12,no credits or all paid,radio or television,741,below 100 DM,1,4,"female not single, or male single",none,3,car or other,22,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,12,no credits or all paid,used car,7865,unknown or none,5,4,"male, married or widowed",none,4,real estate,53,none,own,1,manager or highly qualified,0 to 2,yes,no,bad,50 and over
+no checking account,24,no credits or all paid,new car,2910,unknown or none,4,2,"male, married or widowed",none,1,real estate,34,none,own,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+no checking account,18,all paid at this bank,other,5302,unknown or none,5,2,"male, married or widowed",none,4,real estate,36,none,own,3,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+no checking account,36,no credits or all paid,used car,3620,unknown or none,3,1,"male, married or widowed",guarantor,2,car or other,37,none,rent,1,skilled,3 or more,no,no,good,30 to 39
+no checking account,18,no credits or all paid,furniture,3509,unknown or none,4,4,"female not single, or male single",guarantor,1,unknown or none,25,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,12,no credits or all paid,used car,3017,unknown or none,2,3,"female not single, or male single",none,1,unknown or none,34,none,for free,1,manager or highly qualified,0 to 2,no,no,good,30 to 39
+no checking account,12,no credits or all paid,used car,1657,unknown or none,3,2,"male, married or widowed",none,2,unknown or none,27,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+no checking account,8,all paid at this bank,business,1164,unknown or none,5,3,"male, married or widowed",none,4,real estate,51,bank,own,2,manager or highly qualified,3 or more,yes,no,good,50 and over
+no checking account,36,all paid at this bank,used car,6229,unknown or none,2,4,"female not single, or male single",co-applicant,4,real estate,23,none,for free,2,"unskilled, resident",0 to 2,yes,no,bad,18 to 29
+no checking account,24,critical account,other,1193,unknown or none,1,1,"female not single, or male single",co-applicant,4,real estate,29,none,for free,2,"unskilled, non-resident",0 to 2,no,no,bad,18 to 29
+no checking account,30,delays before,used car,4583,unknown or none,3,2,"male, divorced or separated",guarantor,2,unknown or none,32,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+no checking account,36,all paid at this bank,used car,5371,unknown or none,3,3,"male, married or widowed",guarantor,2,car or other,28,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+no checking account,12,no credits or all paid,used car,708,unknown or none,3,2,"male, married or widowed",guarantor,3,car or other,38,none,rent,1,"unskilled, resident",3 or more,no,no,good,30 to 39
+no checking account,21,all paid at this bank,other,571,unknown or none,5,4,"male, married or widowed",none,4,unknown or none,65,none,rent,2,skilled,0 to 2,no,no,good,50 and over
+no checking account,30,no credits or all paid,furniture,2522,unknown or none,5,1,"male, married or widowed",guarantor,3,car or other,39,none,rent,1,skilled,3 or more,no,no,good,30 to 39
+no checking account,36,no credits or all paid,used car,5179,unknown or none,4,4,"male, married or widowed",none,2,car or other,29,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,36,no credits or all paid,new car,8229,unknown or none,3,2,"male, married or widowed",none,2,car or other,26,none,rent,1,skilled,3 or more,no,no,bad,18 to 29
+200 DM or more,24,all paid at this bank,used car,2028,unknown or none,4,2,"male, married or widowed",none,2,car or other,30,none,rent,2,"unskilled, resident",0 to 2,no,no,good,30 to 39
+no checking account,6,no credits or all paid,other,1374,1000 DM or more,1,4,"female not single, or male single",none,3,car or other,75,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,50 and over
+no checking account,12,no credits or all paid,used car,1289,unknown or none,3,4,"male, married or widowed",guarantor,1,car or other,21,none,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+no checking account,36,no credits or all paid,used car,2712,unknown or none,5,2,"male, married or widowed",none,2,car or other,41,bank,rent,1,skilled,3 or more,no,no,bad,40 to 49
+no checking account,15,all paid at this bank,used car,975,unknown or none,3,2,"male, divorced or separated",none,3,car or other,25,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,6,paid duly so far,used car,1050,unknown or none,1,4,"male, married or widowed",none,1,car or other,35,stores,rent,2,manager or highly qualified,0 to 2,yes,yes,good,30 to 39
+no checking account,6,all paid at this bank,other,609,unknown or none,4,4,"female not single, or male single",none,3,car or other,37,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+no checking account,48,no credits or all paid,new car,4788,unknown or none,4,4,"male, married or widowed",none,3,car or other,26,none,rent,1,skilled,3 or more,no,no,good,18 to 29
+below 0 DM,24,no credits or all paid,used car,3069,below 100 DM,5,4,"male, married or widowed",none,4,real estate,30,none,own,1,skilled,0 to 2,no,no,good,30 to 39
+below 0 DM,12,no credits or all paid,other,836,below 100 DM,2,4,"female not single, or male single",none,2,car or other,23,bank,rent,1,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+no checking account,12,no credits or all paid,used car,2577,unknown or none,3,2,"male, divorced or separated",none,1,savings or life insurance,42,none,rent,1,skilled,0 to 2,no,no,good,40 to 49
+no checking account,12,no credits or all paid,used car,1620,unknown or none,3,2,"female not single, or male single",co-applicant,3,car or other,30,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+no checking account,15,no credits or all paid,used car,1845,unknown or none,2,4,"female not single, or male single",guarantor,1,car or other,46,none,for free,1,skilled,0 to 2,no,no,good,40 to 49
+no checking account,24,no credits or all paid,new car,6579,unknown or none,1,4,"male, married or widowed",none,2,real estate,29,none,own,1,manager or highly qualified,0 to 2,yes,no,good,18 to 29
+no checking account,12,no credits or all paid,other,1893,unknown or none,3,4,"female not single, or male single",guarantor,4,car or other,29,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+no checking account,30,all paid at this bank,new car,10623,unknown or none,5,3,"male, married or widowed",none,4,real estate,38,none,own,3,manager or highly qualified,3 or more,yes,no,good,30 to 39
+no checking account,18,no credits or all paid,other,2249,below 100 DM,4,4,"male, married or widowed",none,3,savings or life insurance,30,none,rent,1,manager or highly qualified,3 or more,yes,no,good,30 to 39
+no checking account,30,no credits or all paid,used car,3108,unknown or none,2,2,"male, divorced or separated",none,4,car or other,31,none,rent,1,"unskilled, resident",0 to 2,no,no,bad,30 to 39
+below 0 DM,12,all paid at this bank,other,958,unknown or none,4,2,"male, married or widowed",none,3,unknown or none,47,none,rent,2,"unskilled, resident",3 or more,no,no,good,40 to 49
+200 DM or more,24,no credits or all paid,new car,9277,1000 DM or more,3,2,"male, divorced or separated",none,4,real estate,48,none,own,1,skilled,0 to 2,yes,no,good,40 to 49
+200 DM or more,24,all paid at this bank,business,6314,unknown or none,1,4,"male, married or widowed",co-applicant,2,real estate,27,bank,rent,2,manager or highly qualified,0 to 2,yes,no,good,18 to 29
+no checking account,12,all paid at this bank,new car,1526,unknown or none,5,4,"male, married or widowed",none,4,real estate,66,none,own,2,manager or highly qualified,0 to 2,no,no,good,50 and over
+no checking account,12,no credits or all paid,used car,3590,unknown or none,3,2,"male, married or widowed",co-applicant,2,car or other,29,none,rent,1,"unskilled, resident",3 or more,no,no,good,18 to 29
+no checking account,24,all paid at this bank,new car,6615,unknown or none,1,2,"male, married or widowed",none,4,real estate,75,none,own,2,manager or highly qualified,0 to 2,yes,no,good,50 and over
+no checking account,6,all paid at this bank,used car,1872,unknown or none,1,4,"male, married or widowed",none,4,real estate,36,none,own,3,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,12,no credits or all paid,other,2859,1000 DM or more,1,4,"male, married or widowed",none,4,real estate,38,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,18,all paid at this bank,furniture,1582,500 to 1000 DM,5,4,"male, married or widowed",none,4,savings or life insurance,46,none,rent,2,skilled,0 to 2,no,no,good,40 to 49
+200 DM or more,6,no credits or all paid,vacation,1238,1000 DM or more,1,4,"male, married or widowed",none,4,car or other,36,none,rent,1,manager or highly qualified,3 or more,yes,no,good,30 to 39
+no checking account,12,no credits or all paid,used car,2578,unknown or none,1,3,"female not single, or male single",none,4,real estate,55,none,own,1,manager or highly qualified,0 to 2,no,no,good,50 and over
+no checking account,15,all paid at this bank,used car,1433,unknown or none,3,4,"female not single, or male single",none,3,car or other,25,none,for free,2,skilled,0 to 2,no,no,good,18 to 29
+no checking account,42,no credits or all paid,used car,7882,unknown or none,4,2,"male, married or widowed",guarantor,4,car or other,45,none,own,1,skilled,3 or more,no,no,good,40 to 49
+no checking account,24,no credits or all paid,used car,4169,unknown or none,3,4,"male, married or widowed",none,4,car or other,28,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+no checking account,36,no credits or all paid,used car,3959,unknown or none,1,4,"male, married or widowed",none,3,car or other,30,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+no checking account,36,no credits or all paid,other,3249,unknown or none,4,2,"male, married or widowed",none,4,real estate,39,bank,own,1,manager or highly qualified,3 or more,yes,no,good,30 to 39
+no checking account,24,no credits or all paid,used car,3149,unknown or none,2,4,"male, married or widowed",none,1,real estate,22,bank,own,1,skilled,0 to 2,no,no,good,18 to 29
+no checking account,12,all paid at this bank,used car,2246,unknown or none,5,3,"male, married or widowed",none,3,car or other,60,none,rent,2,skilled,0 to 2,no,no,bad,50 and over
+no checking account,13,all paid at this bank,retraining,1797,unknown or none,2,3,"male, married or widowed",none,1,car or other,28,bank,rent,2,"unskilled, resident",0 to 2,no,no,good,18 to 29
+no checking account,20,all paid at this bank,used car,4272,unknown or none,5,1,"female not single, or male single",none,4,car or other,24,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+no checking account,24,all paid at this bank,new car,2957,unknown or none,5,4,"male, married or widowed",none,4,car or other,63,none,rent,2,skilled,0 to 2,yes,no,good,50 and over
+no checking account,36,all paid at this bank,used car,2348,unknown or none,3,3,"female, single",none,2,car or other,46,none,rent,2,skilled,0 to 2,yes,no,good,40 to 49
+0 to 200 DM,42,delays before,retraining,6289,unknown or none,2,2,"male, divorced or separated",none,1,car or other,33,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+no checking account,24,all paid at this bank,new car,6419,unknown or none,5,2,"female not single, or male single",none,4,real estate,44,none,own,2,manager or highly qualified,3 or more,yes,no,good,40 to 49
+no checking account,48,all paid at this bank,new car,6143,unknown or none,5,4,"female not single, or male single",none,4,real estate,58,stores,own,2,"unskilled, resident",0 to 2,no,no,bad,50 and over
+200 DM or more,24,all paid at this bank,repairs,1597,unknown or none,5,4,"male, married or widowed",none,4,real estate,54,none,own,2,skilled,3 or more,no,no,good,50 and over
+no checking account,36,no credits or all paid,business,15857,unknown or none,1,2,"male, divorced or separated",co-applicant,3,savings or life insurance,43,none,rent,1,manager or highly qualified,0 to 2,no,no,good,40 to 49
+200 DM or more,24,all paid at this bank,furniture,2223,below 100 DM,5,4,"male, married or widowed",none,4,car or other,52,bank,rent,2,skilled,0 to 2,no,no,good,50 and over
+200 DM or more,48,paid duly so far,furniture,7238,1000 DM or more,5,3,"male, married or widowed",none,3,savings or life insurance,32,bank,rent,2,skilled,3 or more,no,no,good,30 to 39
+below 0 DM,30,paid duly so far,retraining,2503,below 100 DM,5,4,"male, married or widowed",none,2,car or other,41,stores,rent,2,skilled,0 to 2,no,no,good,40 to 49
+below 0 DM,18,no credits or all paid,retraining,2622,below 100 DM,3,4,"male, married or widowed",none,4,savings or life insurance,34,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+below 0 DM,24,no credits or all paid,used car,4351,1000 DM or more,3,1,"female not single, or male single",none,4,car or other,48,none,rent,1,"unskilled, resident",0 to 2,yes,no,good,40 to 49
+below 0 DM,6,no credits or all paid,furniture,368,1000 DM or more,5,4,"male, married or widowed",none,4,car or other,38,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+below 0 DM,12,no credits or all paid,vacation,754,1000 DM or more,5,4,"male, married or widowed",none,4,car or other,38,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,24,all paid at this bank,furniture,2424,1000 DM or more,5,4,"male, married or widowed",none,4,car or other,53,none,rent,2,skilled,0 to 2,no,no,good,50 and over
+below 0 DM,48,paid duly so far,retraining,6681,1000 DM or more,3,4,"male, married or widowed",none,4,real estate,38,none,own,1,skilled,3 or more,yes,no,good,30 to 39
+below 0 DM,18,paid duly so far,retraining,2427,1000 DM or more,5,4,"male, married or widowed",none,2,car or other,42,none,rent,2,skilled,0 to 2,no,no,good,40 to 49
+below 0 DM,24,all paid at this bank,furniture,1216,below 100 DM,2,4,"male, married or widowed",none,4,real estate,38,bank,rent,2,skilled,3 or more,no,no,bad,30 to 39
+below 0 DM,6,no credits or all paid,furniture,753,unknown or none,3,2,"female not single, or male single",guarantor,3,unknown or none,64,none,rent,1,skilled,0 to 2,no,no,good,50 and over
+below 0 DM,7,no credits or all paid,furniture,2576,unknown or none,3,2,"male, married or widowed",guarantor,2,unknown or none,35,none,rent,1,skilled,0 to 2,no,yes,good,30 to 39
+below 0 DM,6,no credits or all paid,furniture,590,unknown or none,2,3,"female, single",none,3,unknown or none,26,none,rent,1,"unskilled, resident",0 to 2,no,yes,good,18 to 29
+below 0 DM,8,no credits or all paid,furniture,1414,unknown or none,3,4,"male, married or widowed",guarantor,2,unknown or none,33,none,rent,1,skilled,0 to 2,no,yes,good,30 to 39
+below 0 DM,12,no credits or all paid,furniture,1103,unknown or none,4,4,"male, married or widowed",guarantor,3,unknown or none,29,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,12,paid duly so far,furniture,585,unknown or none,3,4,"female, single",co-applicant,4,unknown or none,20,none,for free,2,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,6,no credits or all paid,furniture,1068,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,28,none,rent,1,skilled,3 or more,no,no,good,18 to 29
+no checking account,8,all paid at this bank,other,713,unknown or none,5,4,"male, married or widowed",none,4,unknown or none,47,none,rent,2,"unskilled, resident",0 to 2,no,no,good,40 to 49
+below 0 DM,12,no credits or all paid,furniture,1092,unknown or none,3,4,"female not single, or male single",guarantor,4,unknown or none,49,none,rent,2,skilled,0 to 2,yes,no,good,40 to 49
+below 0 DM,7,no credits or all paid,furniture,2329,unknown or none,2,1,"female not single, or male single",guarantor,1,unknown or none,45,none,rent,1,skilled,0 to 2,no,no,good,40 to 49
+below 0 DM,13,all paid at this bank,furniture,882,unknown or none,2,4,"male, married or widowed",guarantor,4,unknown or none,23,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,18,no credits or all paid,furniture,866,unknown or none,3,4,"female, single",guarantor,2,unknown or none,25,none,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+below 0 DM,7,no credits or all paid,furniture,2415,unknown or none,3,3,"male, married or widowed",guarantor,2,unknown or none,34,none,rent,1,skilled,0 to 2,no,no,good,30 to 39
+below 0 DM,13,no credits or all paid,furniture,2101,unknown or none,2,2,"female not single, or male single",guarantor,4,car or other,23,none,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+below 0 DM,18,no credits or all paid,furniture,1301,unknown or none,5,4,"female, single",guarantor,2,unknown or none,32,none,rent,1,"unskilled, resident",0 to 2,no,no,good,30 to 39
+below 0 DM,18,no credits or all paid,furniture,1113,unknown or none,3,4,"female not single, or male single",guarantor,4,unknown or none,26,none,rent,1,"unskilled, resident",3 or more,no,no,good,18 to 29
+below 0 DM,8,no credits or all paid,furniture,760,unknown or none,4,4,"female not single, or male single",guarantor,2,unknown or none,44,none,rent,1,"unskilled, resident",0 to 2,no,no,good,40 to 49
+below 0 DM,12,no credits or all paid,furniture,625,unknown or none,2,4,"female, single",guarantor,1,unknown or none,26,bank,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+0 to 200 DM,6,all paid at this bank,other,1323,below 100 DM,5,2,"male, divorced or separated",none,4,savings or life insurance,28,none,rent,2,skilled,3 or more,yes,no,good,18 to 29
+no checking account,9,all paid at this bank,furniture,1138,unknown or none,3,4,"male, married or widowed",none,4,unknown or none,25,none,rent,2,"unskilled, resident",0 to 2,no,no,good,18 to 29
+below 0 DM,18,all paid at this bank,furniture,1795,unknown or none,5,3,"female not single, or male single",guarantor,4,unknown or none,48,bank,for free,2,"unskilled, resident",0 to 2,yes,no,good,40 to 49
+below 0 DM,15,all paid at this bank,furniture,2728,1000 DM or more,4,4,"male, married or widowed",guarantor,2,unknown or none,35,bank,rent,3,skilled,0 to 2,yes,no,good,30 to 39
+below 0 DM,6,no credits or all paid,furniture,484,unknown or none,4,3,"female, single",guarantor,3,unknown or none,28,bank,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+below 0 DM,10,critical account,furniture,1048,unknown or none,3,4,"male, married or widowed",none,4,unknown or none,23,stores,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+below 0 DM,12,no credits or all paid,furniture,1155,unknown or none,5,3,"female, single",guarantor,3,unknown or none,40,bank,rent,2,"unskilled, resident",0 to 2,no,no,good,40 to 49
+below 0 DM,20,paid duly so far,new car,7057,1000 DM or more,4,3,"male, married or widowed",none,4,car or other,36,bank,for free,2,manager or highly qualified,3 or more,yes,no,good,30 to 39
+below 0 DM,15,all paid at this bank,furniture,1537,1000 DM or more,5,4,"male, married or widowed",guarantor,4,unknown or none,50,none,rent,2,skilled,0 to 2,yes,no,good,50 and over
+no checking account,12,no credits or all paid,furniture,2214,unknown or none,3,4,"male, married or widowed",none,3,car or other,24,none,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,24,all paid at this bank,used car,1585,unknown or none,4,4,"male, married or widowed",none,3,car or other,40,none,rent,2,skilled,0 to 2,no,no,good,40 to 49
+below 0 DM,10,no credits or all paid,used car,1521,unknown or none,3,4,"male, divorced or separated",none,2,savings or life insurance,31,none,rent,1,"unskilled, resident",0 to 2,no,no,good,30 to 39
+below 0 DM,36,critical account,radio or television,3990,1000 DM or more,2,3,"female not single, or male single",none,2,real estate,29,bank,rent,1,"unskilled, non-resident",0 to 2,no,no,good,18 to 29
+0 to 200 DM,18,no credits or all paid,used car,3049,unknown or none,2,1,"female not single, or male single",none,1,car or other,45,stores,rent,1,"unskilled, resident",0 to 2,no,no,good,40 to 49
+no checking account,24,no credits or all paid,furniture,1282,below 100 DM,3,4,"female not single, or male single",none,2,savings or life insurance,32,none,rent,1,"unskilled, resident",0 to 2,no,no,bad,30 to 39
+200 DM or more,60,no credits or all paid,furniture,10144,below 100 DM,4,2,"female not single, or male single",none,4,unknown or none,21,none,rent,1,skilled,0 to 2,yes,no,good,18 to 29
+no checking account,12,no credits or all paid,other,1168,unknown or none,3,4,"female, single",none,3,unknown or none,27,none,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+below 0 DM,6,no credits or all paid,appliances,454,unknown or none,2,3,"female, single",none,1,car or other,22,none,rent,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,15,paid duly so far,new car,3594,unknown or none,2,1,"female not single, or male single",none,2,car or other,46,none,rent,2,"unskilled, resident",0 to 2,no,no,good,40 to 49
+200 DM or more,12,no credits or all paid,used car,1768,unknown or none,3,3,"male, married or widowed",none,2,unknown or none,24,none,for free,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,60,paid duly so far,furniture,15653,unknown or none,4,2,"male, married or widowed",none,4,savings or life insurance,21,none,rent,2,skilled,0 to 2,yes,no,good,18 to 29
+0 to 200 DM,12,paid duly so far,other,2247,unknown or none,3,2,"female not single, or male single",none,2,savings or life insurance,36,stores,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,no credits or all paid,furniture,1413,unknown or none,3,4,"female, single",none,2,car or other,28,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,45,all paid at this bank,new car,4576,below 100 DM,1,3,"male, married or widowed",none,4,savings or life insurance,27,none,rent,1,skilled,0 to 2,no,no,good,18 to 29
+no checking account,24,all paid at this bank,furniture,1231,500 to 1000 DM,5,4,"female not single, or male single",none,4,car or other,57,none,for free,2,manager or highly qualified,0 to 2,yes,no,good,50 and over
+no checking account,36,no credits or all paid,new car,8335,1000 DM or more,5,3,"male, married or widowed",none,4,real estate,47,none,own,1,skilled,0 to 2,no,no,bad,40 to 49
+below 0 DM,36,all paid at this bank,new car,5800,unknown or none,3,3,"male, married or widowed",none,4,savings or life insurance,34,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+no checking account,18,paid duly so far,repairs,8471,1000 DM or more,3,1,"female not single, or male single",none,2,savings or life insurance,23,none,for free,2,skilled,0 to 2,yes,no,good,18 to 29
+no checking account,30,no credits or all paid,used car,3622,500 to 1000 DM,5,4,"female not single, or male single",none,4,car or other,57,none,for free,2,skilled,0 to 2,yes,no,good,50 and over
+no checking account,6,all paid at this bank,furniture,1169,1000 DM or more,5,4,"male, married or widowed",none,4,unknown or none,67,none,rent,2,skilled,0 to 2,yes,no,good,50 and over
+200 DM or more,15,no credits or all paid,radio or television,1262,100 to 500 DM,4,4,"male, married or widowed",none,3,car or other,36,none,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+0 to 200 DM,24,all paid at this bank,used car,3617,1000 DM or more,5,4,"male, married or widowed",co-applicant,4,real estate,20,none,for free,2,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,30,all paid at this bank,other,2181,1000 DM or more,5,4,"male, married or widowed",none,4,unknown or none,36,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+no checking account,48,critical account,retraining,7685,unknown or none,4,2,"female not single, or male single",guarantor,4,savings or life insurance,37,none,for free,1,skilled,0 to 2,no,no,bad,30 to 39
+200 DM or more,48,all paid at this bank,repairs,6110,unknown or none,3,1,"male, married or widowed",none,3,real estate,31,bank,own,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,no credits or all paid,other,3757,unknown or none,5,4,"female not single, or male single",co-applicant,4,real estate,62,none,own,1,skilled,0 to 2,yes,no,good,50 and over
+no checking account,42,all paid at this bank,appliances,3394,unknown or none,1,4,"male, married or widowed",co-applicant,4,savings or life insurance,65,none,rent,2,"unskilled, non-resident",0 to 2,no,no,good,50 and over
+200 DM or more,36,all paid at this bank,retraining,6304,1000 DM or more,5,4,"male, married or widowed",none,4,unknown or none,36,none,rent,2,skilled,0 to 2,no,no,good,30 to 39
+200 DM or more,9,all paid at this bank,repairs,1244,1000 DM or more,5,4,"female not single, or male single",none,4,car or other,41,none,for free,2,"unskilled, resident",0 to 2,no,no,good,40 to 49
+200 DM or more,6,no credits or all paid,other,3518,unknown or none,3,2,"male, married or widowed",guarantor,3,car or other,26,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+200 DM or more,36,delays before,appliances,2613,unknown or none,3,4,"male, married or widowed",none,2,savings or life insurance,27,none,rent,2,skilled,0 to 2,no,no,good,18 to 29
+no checking account,48,no credits or all paid,repairs,7476,unknown or none,4,4,"male, married or widowed",none,1,real estate,50,none,own,1,manager or highly qualified,0 to 2,yes,no,good,50 and over
+200 DM or more,24,no credits or all paid,retraining,4591,500 to 1000 DM,3,2,"male, married or widowed",none,3,car or other,54,none,rent,3,manager or highly qualified,0 to 2,yes,no,bad,50 and over
+below 0 DM,18,no credits or all paid,used car,1924,1000 DM or more,2,4,"female not single, or male single",none,3,unknown or none,27,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,72,no credits or all paid,furniture,5595,below 100 DM,3,2,"female, single",none,2,savings or life insurance,24,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,48,paid duly so far,repairs,6224,unknown or none,5,4,"male, married or widowed",none,4,real estate,50,none,own,1,skilled,0 to 2,no,no,bad,50 and over
+0 to 200 DM,15,no credits or all paid,repairs,1905,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,40,none,for free,1,manager or highly qualified,0 to 2,yes,no,good,40 to 49
+200 DM or more,21,paid duly so far,new car,2993,unknown or none,3,3,"male, married or widowed",none,2,unknown or none,28,stores,rent,2,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,36,paid duly so far,new car,8947,1000 DM or more,4,3,"male, married or widowed",none,2,savings or life insurance,31,stores,rent,1,manager or highly qualified,3 or more,yes,no,good,30 to 39
+no checking account,24,no credits or all paid,used car,4020,unknown or none,3,2,"male, married or widowed",none,2,savings or life insurance,27,stores,rent,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,18,no credits or all paid,new car,2779,unknown or none,3,1,"female, single",none,3,savings or life insurance,21,none,for free,1,skilled,0 to 2,yes,no,good,18 to 29
+200 DM or more,21,no credits or all paid,other,2782,100 to 500 DM,4,1,"female not single, or male single",none,2,savings or life insurance,31,bank,rent,1,manager or highly qualified,0 to 2,no,no,good,30 to 39
+200 DM or more,12,no credits or all paid,other,1884,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,39,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+200 DM or more,36,all paid at this bank,new car,11054,1000 DM or more,3,4,"male, married or widowed",none,2,savings or life insurance,30,none,rent,1,manager or highly qualified,0 to 2,yes,no,good,30 to 39
+below 0 DM,60,paid duly so far,furniture,9157,1000 DM or more,3,2,"male, married or widowed",none,2,real estate,27,none,own,1,manager or highly qualified,0 to 2,no,no,good,18 to 29
+below 0 DM,42,critical account,new car,9283,unknown or none,1,1,"male, married or widowed",none,2,real estate,55,bank,own,1,manager or highly qualified,0 to 2,yes,no,good,50 and over
+200 DM or more,60,no credits or all paid,other,6527,1000 DM or more,3,4,"male, married or widowed",none,4,real estate,34,none,own,1,skilled,3 or more,yes,no,good,30 to 39
+200 DM or more,15,all paid at this bank,new car,3368,500 to 1000 DM,5,3,"male, married or widowed",none,4,real estate,23,none,for free,2,skilled,0 to 2,yes,no,good,18 to 29
+no checking account,15,no credits or all paid,other,2511,unknown or none,1,1,"female not single, or male single",none,4,savings or life insurance,23,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+no checking account,36,no credits or all paid,new car,5493,unknown or none,5,2,"male, married or widowed",none,4,real estate,42,none,own,1,skilled,3 or more,no,no,good,40 to 49
+200 DM or more,6,no credits or all paid,radio or television,1338,100 to 500 DM,3,1,"male, divorced or separated",none,4,unknown or none,62,none,rent,1,skilled,0 to 2,no,no,good,50 and over
+below 0 DM,9,no credits or all paid,furniture,1082,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,37,none,rent,2,"unskilled, resident",0 to 2,no,no,good,30 to 39
+200 DM or more,18,all paid at this bank,furniture,1149,500 to 1000 DM,3,4,"male, married or widowed",none,3,unknown or none,46,none,rent,2,skilled,0 to 2,no,no,good,40 to 49
+below 0 DM,15,no credits or all paid,appliances,1308,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,38,none,rent,2,"unskilled, resident",0 to 2,no,no,good,30 to 39
+below 0 DM,20,delays before,new car,6148,below 100 DM,5,3,"female, single",none,4,savings or life insurance,31,bank,rent,2,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,12,no credits or all paid,used car,1736,unknown or none,4,3,"female not single, or male single",none,4,unknown or none,31,none,rent,1,"unskilled, resident",0 to 2,no,no,good,30 to 39
+200 DM or more,12,no credits or all paid,furniture,3059,500 to 1000 DM,4,2,"male, divorced or separated",none,4,unknown or none,61,none,rent,1,"unskilled, resident",0 to 2,no,no,good,50 and over
+no checking account,24,no credits or all paid,used car,2996,1000 DM or more,3,2,"female, single",none,4,savings or life insurance,20,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+200 DM or more,30,all paid at this bank,new car,7596,1000 DM or more,5,1,"male, married or widowed",none,4,savings or life insurance,63,none,rent,2,skilled,0 to 2,no,no,good,50 and over
+200 DM or more,30,no credits or all paid,new car,4811,1000 DM or more,4,2,"female not single, or male single",none,4,car or other,24,stores,for free,1,"unskilled, resident",0 to 2,no,no,good,18 to 29
+200 DM or more,6,no credits or all paid,used car,1766,unknown or none,3,1,"female, single",none,2,car or other,21,none,for free,1,skilled,0 to 2,no,no,good,18 to 29
+below 0 DM,24,no credits or all paid,new car,2760,1000 DM or more,5,4,"male, married or widowed",none,4,real estate,36,bank,own,1,skilled,0 to 2,yes,no,good,30 to 39
+200 DM or more,24,all paid at this bank,appliances,5507,unknown or none,5,3,"male, married or widowed",none,4,real estate,44,none,own,2,skilled,0 to 2,no,no,good,40 to 49
+below 0 DM,9,no credits or all paid,repairs,1199,unknown or none,4,4,"female not single, or male single",none,4,car or other,67,none,rent,2,manager or highly qualified,0 to 2,yes,no,good,50 and over
+0 to 200 DM,24,no credits or all paid,used car,2892,unknown or none,5,3,"male, divorced or separated",none,4,real estate,51,none,own,1,skilled,0 to 2,no,no,good,50 and over
+below 0 DM,36,paid duly so far,other,2862,below 100 DM,5,4,"male, married or widowed",none,3,real estate,30,none,own,1,skilled,0 to 2,no,no,good,30 to 39
+no checking account,9,no credits or all paid,other,654,unknown or none,3,4,"male, married or widowed",none,3,savings or life insurance,28,none,rent,1,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+below 0 DM,9,all paid at this bank,repairs,1136,500 to 1000 DM,5,4,"male, married or widowed",none,3,real estate,32,none,own,2,skilled,3 or more,no,no,bad,30 to 39
+below 0 DM,24,no credits or all paid,new car,4113,100 to 500 DM,2,3,"female not single, or male single",none,4,savings or life insurance,28,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,6,no credits or all paid,other,14555,1000 DM or more,1,1,"male, married or widowed",none,2,car or other,23,none,rent,1,"unskilled, non-resident",0 to 2,yes,no,bad,18 to 29
+no checking account,15,delays before,other,950,unknown or none,5,4,"male, married or widowed",none,3,savings or life insurance,33,none,for free,2,skilled,3 or more,no,no,bad,30 to 39
+no checking account,24,all paid at this bank,other,1199,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,60,none,rent,2,"unskilled, resident",0 to 2,no,no,bad,50 and over
+no checking account,12,delays before,other,1082,unknown or none,3,4,"male, married or widowed",none,4,savings or life insurance,48,bank,rent,2,skilled,0 to 2,no,no,bad,40 to 49
+below 0 DM,30,no credits or all paid,other,2150,unknown or none,3,4,"female not single, or male single",guarantor,2,real estate,24,bank,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,36,all paid at this bank,other,2820,unknown or none,2,4,"male, divorced or separated",none,4,savings or life insurance,27,none,rent,2,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,48,no credits or all paid,furniture,3060,unknown or none,4,4,"male, married or widowed",none,4,unknown or none,28,none,rent,2,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,18,no credits or all paid,furniture,2600,unknown or none,3,4,"male, married or widowed",none,4,real estate,65,none,own,2,skilled,0 to 2,no,no,bad,50 and over
+200 DM or more,21,delays before,other,5003,1000 DM or more,3,1,"female not single, or male single",none,4,car or other,29,bank,rent,2,skilled,0 to 2,yes,no,bad,18 to 29
+below 0 DM,60,no credits or all paid,repairs,6288,unknown or none,3,4,"male, married or widowed",none,4,real estate,42,none,own,1,skilled,0 to 2,no,no,bad,40 to 49
+200 DM or more,24,paid duly so far,other,2538,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,47,none,rent,2,"unskilled, resident",3 or more,no,no,bad,40 to 49
+200 DM or more,9,no credits or all paid,furniture,1478,unknown or none,4,4,"male, married or widowed",none,2,savings or life insurance,22,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,39,all paid at this bank,furniture,4933,unknown or none,4,2,"male, married or widowed",guarantor,2,unknown or none,25,none,rent,2,skilled,0 to 2,no,no,bad,18 to 29
+200 DM or more,18,all paid at this bank,other,1530,unknown or none,3,3,"male, married or widowed",none,2,car or other,32,bank,rent,2,skilled,0 to 2,no,no,bad,30 to 39
+below 0 DM,9,critical account,other,1437,below 100 DM,4,2,"male, married or widowed",none,3,real estate,29,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,15,no credits or all paid,radio or television,1275,1000 DM or more,3,4,"female not single, or male single",none,2,savings or life insurance,24,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,24,no credits or all paid,furniture,1823,unknown or none,1,4,"male, married or widowed",none,2,savings or life insurance,30,stores,rent,1,manager or highly qualified,3 or more,no,no,bad,30 to 39
+no checking account,9,no credits or all paid,other,1422,unknown or none,2,3,"male, married or widowed",none,2,real estate,27,none,own,1,manager or highly qualified,0 to 2,yes,no,bad,18 to 29
+no checking account,18,no credits or all paid,radio or television,1217,unknown or none,3,4,"female, single",none,3,unknown or none,47,none,rent,1,"unskilled, resident",0 to 2,yes,no,bad,40 to 49
+no checking account,36,no credits or all paid,other,9271,unknown or none,4,2,"male, married or widowed",none,1,savings or life insurance,24,none,rent,1,skilled,0 to 2,yes,no,bad,18 to 29
+no checking account,36,paid duly so far,retraining,2145,unknown or none,4,2,"male, married or widowed",none,1,savings or life insurance,24,none,rent,2,skilled,0 to 2,yes,no,bad,18 to 29
+no checking account,36,no credits or all paid,other,1842,unknown or none,2,4,"female not single, or male single",none,4,savings or life insurance,34,none,rent,1,skilled,0 to 2,yes,no,bad,30 to 39
+below 0 DM,18,paid duly so far,used car,4297,unknown or none,5,4,"male, divorced or separated",none,3,real estate,40,none,rent,1,manager or highly qualified,0 to 2,yes,no,bad,40 to 49
+no checking account,6,all paid at this bank,used car,3384,unknown or none,3,1,"male, divorced or separated",none,4,unknown or none,44,none,for free,1,manager or highly qualified,0 to 2,yes,no,bad,40 to 49
+below 0 DM,18,all paid at this bank,furniture,1245,unknown or none,3,4,"female, single",none,2,savings or life insurance,33,none,rent,1,skilled,0 to 2,no,no,bad,30 to 39
+200 DM or more,15,no credits or all paid,repairs,4623,below 100 DM,3,3,"male, married or widowed",none,2,car or other,40,none,rent,1,manager or highly qualified,0 to 2,yes,no,bad,40 to 49
+below 0 DM,30,all paid at this bank,used car,8386,unknown or none,4,2,"male, married or widowed",none,2,car or other,49,none,rent,1,skilled,0 to 2,no,no,bad,40 to 49
+no checking account,24,paid duly so far,furniture,1024,unknown or none,2,4,"female, single",none,4,unknown or none,48,stores,rent,1,skilled,0 to 2,no,no,bad,40 to 49
+below 0 DM,36,no credits or all paid,other,14318,unknown or none,5,4,"male, married or widowed",none,2,real estate,57,none,own,1,manager or highly qualified,0 to 2,yes,no,bad,50 and over
+below 0 DM,6,critical account,repairs,433,500 to 1000 DM,2,4,"female not single, or male single",none,2,car or other,24,bank,for free,1,skilled,3 or more,no,no,bad,18 to 29
+no checking account,12,critical account,furniture,2149,unknown or none,3,4,"male, divorced or separated",none,1,real estate,29,none,own,1,skilled,0 to 2,no,no,bad,18 to 29
+200 DM or more,24,no credits or all paid,furniture,2397,100 to 500 DM,5,3,"male, married or widowed",none,2,savings or life insurance,35,bank,rent,2,skilled,0 to 2,yes,no,bad,30 to 39
+below 0 DM,6,critical account,other,931,below 100 DM,2,1,"female not single, or male single",none,1,car or other,32,stores,rent,1,"unskilled, resident",0 to 2,no,no,bad,30 to 39
+below 0 DM,15,paid duly so far,appliances,1512,500 to 1000 DM,3,3,"female, single",none,3,car or other,61,stores,rent,2,skilled,0 to 2,no,no,bad,50 and over
+below 0 DM,24,delays before,retraining,4241,unknown or none,3,1,"male, married or widowed",none,4,unknown or none,36,none,rent,3,"unskilled, resident",0 to 2,yes,no,bad,30 to 39
+below 0 DM,24,all paid at this bank,used car,4736,unknown or none,2,2,"female not single, or male single",none,4,savings or life insurance,25,bank,rent,1,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+below 0 DM,15,delays before,other,1778,unknown or none,2,2,"female not single, or male single",none,1,unknown or none,26,none,for free,2,"unskilled, non-resident",0 to 2,no,no,bad,18 to 29
+0 to 200 DM,15,no credits or all paid,furniture,2327,unknown or none,2,2,"female not single, or male single",none,3,unknown or none,25,none,rent,1,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+no checking account,24,critical account,used car,6872,unknown or none,2,2,"male, divorced or separated",none,1,car or other,55,bank,rent,1,skilled,0 to 2,yes,no,bad,50 and over
+no checking account,12,no credits or all paid,repairs,795,unknown or none,2,4,"female not single, or male single",none,4,car or other,53,none,rent,1,skilled,0 to 2,no,no,bad,50 and over
+0 to 200 DM,30,paid duly so far,retraining,1908,unknown or none,5,4,"male, married or widowed",none,4,unknown or none,66,none,rent,1,manager or highly qualified,0 to 2,yes,no,bad,50 and over
+below 0 DM,36,delays before,retraining,1953,unknown or none,5,4,"male, married or widowed",none,4,real estate,61,none,own,1,manager or highly qualified,0 to 2,yes,no,bad,50 and over
+0 to 200 DM,18,no credits or all paid,used car,2864,unknown or none,3,2,"male, married or widowed",none,1,unknown or none,34,none,rent,1,"unskilled, resident",3 or more,no,no,bad,30 to 39
+0 to 200 DM,21,all paid at this bank,repairs,2319,unknown or none,2,2,"male, divorced or separated",none,1,savings or life insurance,33,none,for free,1,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,24,no credits or all paid,other,915,1000 DM or more,5,4,"female not single, or male single",none,2,savings or life insurance,29,bank,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+0 to 200 DM,24,no credits or all paid,other,947,unknown or none,4,4,"male, married or widowed",none,3,real estate,38,bank,own,1,skilled,3 or more,no,no,bad,30 to 39
+no checking account,24,no credits or all paid,other,1381,1000 DM or more,3,4,"female not single, or male single",none,2,car or other,35,none,rent,1,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,24,no credits or all paid,other,1285,1000 DM or more,4,4,"female not single, or male single",none,4,real estate,32,none,for free,1,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,24,no credits or all paid,other,1371,1000 DM or more,3,4,"female not single, or male single",none,4,unknown or none,25,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,18,no credits or all paid,other,1042,1000 DM or more,3,4,"female not single, or male single",none,2,car or other,33,none,rent,1,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,12,no credits or all paid,other,900,1000 DM or more,3,4,"female, single",none,2,savings or life insurance,23,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,24,no credits or all paid,other,1207,unknown or none,2,4,"female not single, or male single",none,4,car or other,24,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,18,delays before,other,2278,below 100 DM,2,3,"female not single, or male single",none,3,savings or life insurance,28,none,rent,2,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,60,paid duly so far,retraining,6836,unknown or none,5,3,"male, married or widowed",none,4,real estate,63,none,rent,2,skilled,0 to 2,yes,no,bad,50 and over
+no checking account,24,no credits or all paid,used car,3345,unknown or none,5,4,"male, married or widowed",none,2,car or other,39,none,for free,1,manager or highly qualified,0 to 2,yes,no,bad,30 to 39
+no checking account,6,critical account,repairs,1198,unknown or none,5,4,"female not single, or male single",none,4,real estate,35,none,own,1,skilled,0 to 2,no,no,bad,30 to 39
+below 0 DM,48,no credits or all paid,retraining,15672,unknown or none,3,2,"male, married or widowed",none,2,savings or life insurance,23,none,rent,1,skilled,0 to 2,yes,no,bad,18 to 29
+no checking account,60,no credits or all paid,retraining,7297,unknown or none,5,4,"male, married or widowed",co-applicant,4,real estate,36,none,for free,1,skilled,0 to 2,no,no,bad,30 to 39
+200 DM or more,18,no credits or all paid,appliances,1943,unknown or none,2,4,"female not single, or male single",none,4,unknown or none,23,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,18,no credits or all paid,furniture,3190,unknown or none,3,2,"female not single, or male single",none,2,unknown or none,24,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,9,critical account,new car,5129,unknown or none,5,2,"female not single, or male single",none,4,real estate,74,bank,own,1,manager or highly qualified,3 or more,yes,no,bad,50 and over
+200 DM or more,18,paid duly so far,used car,1808,unknown or none,4,4,"female not single, or male single",none,1,unknown or none,22,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+0 to 200 DM,10,no credits or all paid,other,1240,below 100 DM,5,1,"female not single, or male single",none,4,real estate,48,none,own,1,"unskilled, resident",3 or more,no,no,bad,40 to 49
+no checking account,12,no credits or all paid,other,759,unknown or none,4,4,"male, married or widowed",none,2,unknown or none,26,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,8,no credits or all paid,used car,1237,unknown or none,3,3,"female not single, or male single",none,4,unknown or none,24,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+200 DM or more,9,no credits or all paid,used car,1980,unknown or none,2,2,"female not single, or male single",co-applicant,2,savings or life insurance,19,none,for free,2,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,48,no credits or all paid,furniture,10961,500 to 1000 DM,4,1,"male, married or widowed",co-applicant,2,real estate,27,bank,rent,2,skilled,0 to 2,yes,no,bad,18 to 29
+no checking account,36,paid duly so far,repairs,6887,unknown or none,3,4,"male, married or widowed",none,3,car or other,29,stores,rent,1,skilled,0 to 2,yes,no,bad,18 to 29
+no checking account,24,no credits or all paid,furniture,1938,unknown or none,2,4,"male, divorced or separated",none,3,car or other,32,none,rent,1,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,21,no credits or all paid,furniture,1835,unknown or none,3,3,"female not single, or male single",none,2,unknown or none,25,none,rent,2,skilled,0 to 2,yes,no,bad,18 to 29
+no checking account,24,paid duly so far,furniture,1659,unknown or none,2,4,"female not single, or male single",none,2,savings or life insurance,29,none,for free,1,"unskilled, resident",0 to 2,yes,no,bad,18 to 29
+below 0 DM,6,paid duly so far,other,1209,unknown or none,1,4,"male, married or widowed",none,4,car or other,47,none,rent,1,manager or highly qualified,0 to 2,yes,no,bad,40 to 49
+below 0 DM,48,delays before,retraining,3844,below 100 DM,4,4,"male, married or widowed",none,4,real estate,34,none,own,1,"unskilled, resident",3 or more,no,no,bad,30 to 39
+no checking account,12,all paid at this bank,other,4843,unknown or none,5,3,"male, married or widowed",co-applicant,4,car or other,43,none,for free,2,skilled,0 to 2,yes,no,bad,40 to 49
+below 0 DM,12,no credits or all paid,appliances,639,unknown or none,3,4,"male, married or widowed",none,2,savings or life insurance,30,none,rent,1,skilled,0 to 2,no,no,bad,30 to 39
+below 0 DM,48,no credits or all paid,furniture,5951,unknown or none,3,2,"female not single, or male single",none,2,unknown or none,22,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,36,delays before,furniture,3804,unknown or none,3,4,"female not single, or male single",none,1,savings or life insurance,42,none,rent,1,skilled,0 to 2,yes,no,bad,40 to 49
+200 DM or more,36,paid duly so far,furniture,4463,unknown or none,3,4,"male, married or widowed",none,2,savings or life insurance,26,none,rent,2,manager or highly qualified,0 to 2,yes,no,bad,18 to 29
+200 DM or more,36,paid duly so far,retraining,7980,1000 DM or more,2,4,"male, married or widowed",none,4,savings or life insurance,27,none,for free,2,skilled,0 to 2,yes,no,bad,18 to 29
+0 to 200 DM,36,no credits or all paid,furniture,4210,unknown or none,3,4,"male, married or widowed",none,2,savings or life insurance,26,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+200 DM or more,6,no credits or all paid,used car,4611,unknown or none,2,1,"female not single, or male single",none,4,car or other,32,none,rent,1,skilled,0 to 2,no,no,bad,30 to 39
+below 0 DM,24,no credits or all paid,new car,11560,unknown or none,3,1,"female not single, or male single",none,4,savings or life insurance,23,none,for free,2,manager or highly qualified,0 to 2,no,no,bad,18 to 29
+200 DM or more,18,delays before,retraining,4165,unknown or none,3,2,"male, married or widowed",none,2,savings or life insurance,36,stores,rent,2,skilled,3 or more,no,no,bad,30 to 39
+below 0 DM,24,no credits or all paid,used car,4057,unknown or none,4,3,"male, divorced or separated",none,3,savings or life insurance,43,none,rent,1,skilled,0 to 2,yes,no,bad,40 to 49
+200 DM or more,18,critical account,other,6458,unknown or none,5,2,"male, married or widowed",none,4,real estate,39,bank,rent,2,manager or highly qualified,3 or more,yes,no,bad,30 to 39
+200 DM or more,12,no credits or all paid,other,1386,100 to 500 DM,3,2,"female not single, or male single",none,2,car or other,26,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,36,no credits or all paid,repairs,1977,1000 DM or more,5,4,"male, married or widowed",none,4,real estate,40,none,rent,1,manager or highly qualified,0 to 2,yes,no,bad,40 to 49
+below 0 DM,18,all paid at this bank,used car,1928,unknown or none,2,2,"male, married or widowed",none,2,unknown or none,31,none,rent,2,"unskilled, resident",0 to 2,no,no,bad,30 to 39
+200 DM or more,12,no credits or all paid,used car,1123,100 to 500 DM,3,4,"female not single, or male single",none,4,savings or life insurance,29,none,for free,1,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+below 0 DM,24,no credits or all paid,business,11328,unknown or none,3,2,"male, married or widowed",co-applicant,3,savings or life insurance,29,bank,rent,2,manager or highly qualified,0 to 2,yes,no,bad,18 to 29
+below 0 DM,24,all paid at this bank,business,11938,unknown or none,3,2,"male, married or widowed",co-applicant,3,savings or life insurance,39,none,rent,2,manager or highly qualified,3 or more,yes,no,bad,30 to 39
+below 0 DM,27,all paid at this bank,furniture,2520,100 to 500 DM,3,4,"male, married or widowed",none,2,car or other,23,none,rent,2,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+below 0 DM,30,paid duly so far,furniture,1919,below 100 DM,2,4,"male, married or widowed",none,3,real estate,30,stores,rent,2,manager or highly qualified,0 to 2,no,no,bad,30 to 39
+below 0 DM,60,critical account,business,14782,below 100 DM,5,3,"female not single, or male single",none,4,real estate,60,bank,own,2,manager or highly qualified,0 to 2,yes,no,bad,50 and over
+below 0 DM,36,no credits or all paid,furniture,2671,below 100 DM,3,4,"female not single, or male single",co-applicant,4,real estate,50,none,own,1,skilled,0 to 2,no,no,bad,50 and over
+below 0 DM,36,no credits or all paid,repairs,12612,below 100 DM,3,1,"male, married or widowed",none,4,real estate,47,none,own,1,skilled,3 or more,yes,no,bad,40 to 49
+below 0 DM,45,no credits or all paid,furniture,3031,below 100 DM,3,4,"male, married or widowed",guarantor,4,car or other,21,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,12,critical account,furniture,626,unknown or none,3,4,"female not single, or male single",none,4,unknown or none,24,bank,rent,1,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+below 0 DM,24,all paid at this bank,retraining,1935,unknown or none,5,4,"male, divorced or separated",none,4,unknown or none,31,none,rent,2,skilled,0 to 2,yes,no,bad,30 to 39
+0 to 200 DM,24,all paid at this bank,other,1344,1000 DM or more,4,4,"male, married or widowed",none,2,unknown or none,37,bank,rent,2,"unskilled, resident",3 or more,no,no,bad,30 to 39
+200 DM or more,18,no credits or all paid,used car,1533,unknown or none,2,4,"female, single",co-applicant,1,car or other,43,none,rent,1,"unskilled, resident",3 or more,no,no,bad,40 to 49
+no checking account,48,no credits or all paid,other,3931,unknown or none,4,4,"male, married or widowed",none,4,real estate,46,none,own,1,skilled,3 or more,no,no,bad,40 to 49
+no checking account,24,critical account,used car,3349,100 to 500 DM,2,4,"male, married or widowed",none,4,real estate,30,none,own,1,skilled,3 or more,yes,no,bad,30 to 39
+no checking account,36,no credits or all paid,furniture,2302,unknown or none,3,4,"male, divorced or separated",none,4,savings or life insurance,31,none,for free,1,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,42,no credits or all paid,furniture,3965,unknown or none,2,4,"male, married or widowed",none,3,savings or life insurance,34,none,rent,1,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,12,no credits or all paid,furniture,727,below 100 DM,2,4,"female, single",none,3,real estate,33,none,rent,1,"unskilled, resident",0 to 2,yes,no,bad,30 to 39
+200 DM or more,48,no credits or all paid,retraining,3914,1000 DM or more,3,4,"male, divorced or separated",none,2,unknown or none,38,bank,rent,1,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,48,no credits or all paid,retraining,4308,unknown or none,2,3,"female not single, or male single",none,4,car or other,24,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,12,no credits or all paid,furniture,1534,unknown or none,2,1,"female, single",none,1,unknown or none,23,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+200 DM or more,18,all paid at this bank,other,2775,unknown or none,4,2,"male, married or widowed",none,2,car or other,31,bank,rent,2,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,40,all paid at this bank,repairs,5998,unknown or none,3,4,"male, married or widowed",none,3,real estate,27,bank,rent,1,skilled,0 to 2,yes,no,bad,18 to 29
+0 to 200 DM,15,all paid at this bank,furniture,1271,1000 DM or more,3,3,"male, married or widowed",none,4,real estate,39,none,own,2,skilled,0 to 2,yes,no,bad,30 to 39
+below 0 DM,12,no credits or all paid,other,1295,unknown or none,2,3,"female not single, or male single",none,1,savings or life insurance,25,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,36,no credits or all paid,new car,9398,unknown or none,2,1,"female, single",none,4,savings or life insurance,28,none,for free,1,manager or highly qualified,0 to 2,yes,no,bad,18 to 29
+below 0 DM,12,no credits or all paid,used car,951,below 100 DM,2,4,"female not single, or male single",none,4,savings or life insurance,27,bank,for free,4,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,24,no credits or all paid,other,1355,unknown or none,2,3,"female not single, or male single",none,4,savings or life insurance,25,none,rent,1,"unskilled, resident",0 to 2,yes,no,bad,18 to 29
+no checking account,48,no credits or all paid,radio or television,3051,unknown or none,3,3,"male, married or widowed",none,4,savings or life insurance,54,none,rent,1,skilled,0 to 2,no,no,bad,50 and over
+200 DM or more,36,all paid at this bank,other,7855,unknown or none,3,4,"female not single, or male single",none,2,unknown or none,25,stores,rent,2,skilled,0 to 2,yes,no,bad,18 to 29
+200 DM or more,18,no credits or all paid,furniture,433,unknown or none,1,3,"female not single, or male single",co-applicant,4,unknown or none,22,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+200 DM or more,36,paid duly so far,retraining,9572,unknown or none,2,1,"male, divorced or separated",none,1,savings or life insurance,28,none,rent,2,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,24,critical account,repairs,1837,unknown or none,4,4,"female not single, or male single",none,4,real estate,34,bank,own,1,"unskilled, resident",0 to 2,no,no,bad,30 to 39
+below 0 DM,30,all paid at this bank,other,4249,unknown or none,1,4,"female, single",none,2,savings or life insurance,28,none,rent,2,manager or highly qualified,0 to 2,no,no,bad,18 to 29
+below 0 DM,30,all paid at this bank,other,5234,unknown or none,1,4,"female, single",none,2,savings or life insurance,28,none,rent,2,manager or highly qualified,0 to 2,no,no,bad,18 to 29
+no checking account,48,no credits or all paid,furniture,6758,unknown or none,3,3,"female not single, or male single",none,2,savings or life insurance,31,none,rent,1,skilled,0 to 2,yes,no,bad,30 to 39
+no checking account,9,no credits or all paid,furniture,1366,unknown or none,2,3,"female not single, or male single",none,4,car or other,22,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,24,critical account,business,1358,1000 DM or more,5,4,"male, married or widowed",none,3,savings or life insurance,40,stores,rent,1,manager or highly qualified,0 to 2,yes,no,bad,40 to 49
+no checking account,18,no credits or all paid,used car,2473,unknown or none,1,4,"male, married or widowed",none,1,savings or life insurance,25,none,rent,1,"unskilled, non-resident",0 to 2,no,no,bad,18 to 29
+0 to 200 DM,9,delays before,furniture,1337,unknown or none,2,4,"male, married or widowed",none,2,savings or life insurance,34,none,rent,2,manager or highly qualified,0 to 2,yes,no,bad,30 to 39
+no checking account,48,no credits or all paid,other,7763,unknown or none,5,4,"male, married or widowed",none,4,real estate,42,bank,own,1,manager or highly qualified,0 to 2,no,no,bad,40 to 49
+below 0 DM,15,critical account,other,1264,below 100 DM,3,2,"female, single",none,2,car or other,25,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,15,no credits or all paid,other,2631,below 100 DM,3,2,"female not single, or male single",none,4,savings or life insurance,28,none,for free,2,skilled,0 to 2,yes,no,bad,18 to 29
+below 0 DM,48,no credits or all paid,other,6560,below 100 DM,4,3,"male, married or widowed",none,2,car or other,24,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,24,no credits or all paid,other,3123,unknown or none,2,4,"female not single, or male single",none,1,car or other,27,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,36,all paid at this bank,repairs,8065,unknown or none,3,3,"female not single, or male single",none,2,real estate,25,none,rent,2,manager or highly qualified,0 to 2,yes,no,bad,18 to 29
+no checking account,24,no credits or all paid,furniture,2439,unknown or none,2,4,"female not single, or male single",none,4,unknown or none,35,none,rent,1,skilled,0 to 2,yes,no,bad,30 to 39
+below 0 DM,36,no credits or all paid,used car,9034,below 100 DM,2,4,"male, married or widowed",co-applicant,1,real estate,29,none,for free,1,manager or highly qualified,0 to 2,yes,no,bad,18 to 29
+below 0 DM,60,no credits or all paid,other,14027,unknown or none,4,4,"male, married or widowed",none,2,real estate,27,none,rent,1,manager or highly qualified,0 to 2,yes,no,bad,18 to 29
+no checking account,36,all paid at this bank,new car,9629,unknown or none,4,4,"male, married or widowed",none,4,savings or life insurance,24,none,rent,2,skilled,0 to 2,yes,no,bad,18 to 29
+below 0 DM,12,no credits or all paid,furniture,1484,1000 DM or more,3,2,"female, single",none,1,unknown or none,25,none,rent,1,skilled,0 to 2,yes,no,bad,18 to 29
+no checking account,18,no credits or all paid,used car,1131,unknown or none,1,4,"female not single, or male single",none,2,savings or life insurance,33,none,rent,1,skilled,0 to 2,no,no,bad,30 to 39
+below 0 DM,24,paid duly so far,used car,2064,unknown or none,1,3,"female not single, or male single",none,2,car or other,34,none,rent,1,manager or highly qualified,0 to 2,yes,no,bad,30 to 39
+below 0 DM,18,no credits or all paid,new car,12976,unknown or none,1,3,"female not single, or male single",none,4,real estate,38,none,own,1,manager or highly qualified,0 to 2,yes,no,bad,30 to 39
+200 DM or more,21,paid duly so far,retraining,2580,100 to 500 DM,2,4,"male, married or widowed",none,2,unknown or none,41,bank,rent,1,"unskilled, resident",3 or more,no,no,bad,40 to 49
+200 DM or more,27,no credits or all paid,other,2570,unknown or none,3,3,"female not single, or male single",none,3,unknown or none,21,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,27,no credits or all paid,retraining,3915,unknown or none,3,4,"male, married or widowed",none,2,savings or life insurance,36,none,rent,1,skilled,3 or more,yes,no,bad,30 to 39
+200 DM or more,10,no credits or all paid,other,1309,1000 DM or more,3,4,"male, married or widowed",guarantor,4,car or other,27,none,rent,1,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+no checking account,24,no credits or all paid,other,4817,unknown or none,4,2,"male, married or widowed",co-applicant,3,car or other,31,none,rent,1,skilled,0 to 2,yes,no,bad,30 to 39
+no checking account,12,no credits or all paid,other,2579,unknown or none,2,4,"male, married or widowed",none,1,unknown or none,33,none,rent,1,"unskilled, resident",3 or more,no,no,bad,30 to 39
+below 0 DM,36,paid duly so far,other,2225,unknown or none,5,4,"male, married or widowed",none,4,real estate,57,bank,own,2,skilled,0 to 2,yes,no,bad,50 and over
+no checking account,18,no credits or all paid,used car,4153,unknown or none,3,2,"male, married or widowed",co-applicant,3,savings or life insurance,42,none,rent,1,skilled,0 to 2,no,no,bad,40 to 49
+no checking account,18,delays before,used car,3114,unknown or none,2,1,"female not single, or male single",none,4,car or other,26,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,18,all paid at this bank,used car,2124,unknown or none,3,4,"female not single, or male single",none,4,unknown or none,24,none,for free,2,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,18,critical account,used car,1553,unknown or none,3,4,"male, married or widowed",none,3,savings or life insurance,44,bank,rent,1,skilled,0 to 2,no,no,bad,40 to 49
+no checking account,30,no credits or all paid,used car,2406,unknown or none,4,4,"female not single, or male single",none,4,unknown or none,23,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,24,paid duly so far,other,1333,unknown or none,1,4,"male, married or widowed",none,2,unknown or none,43,none,own,2,skilled,3 or more,no,no,bad,40 to 49
+no checking account,48,delays before,used car,7119,unknown or none,3,3,"male, married or widowed",none,4,real estate,53,none,own,2,skilled,3 or more,no,no,bad,50 and over
+no checking account,24,paid duly so far,other,4870,unknown or none,3,3,"male, married or widowed",none,4,real estate,53,none,own,2,skilled,3 or more,no,no,bad,50 and over
+no checking account,12,all paid at this bank,other,691,unknown or none,5,4,"male, married or widowed",none,3,car or other,35,none,rent,2,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,42,paid duly so far,furniture,4370,unknown or none,4,3,"male, married or widowed",none,2,car or other,26,bank,rent,2,skilled,3 or more,yes,no,bad,18 to 29
+no checking account,36,critical account,used car,2746,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,31,bank,rent,1,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,24,delays before,used car,4110,unknown or none,5,3,"male, married or widowed",none,4,real estate,23,bank,for free,2,skilled,3 or more,no,no,bad,18 to 29
+no checking account,18,no credits or all paid,used car,2462,unknown or none,3,2,"male, married or widowed",none,2,savings or life insurance,22,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,12,no credits or all paid,used car,1282,unknown or none,3,2,"female not single, or male single",none,4,savings or life insurance,20,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,12,delays before,used car,2969,unknown or none,2,4,"female not single, or male single",none,3,car or other,25,none,for free,2,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,48,delays before,new car,4605,unknown or none,5,3,"male, married or widowed",none,4,real estate,24,none,own,2,skilled,3 or more,no,no,bad,18 to 29
+no checking account,48,all paid at this bank,new car,6331,unknown or none,5,4,"male, married or widowed",none,4,real estate,46,none,own,2,skilled,0 to 2,yes,no,bad,40 to 49
+no checking account,24,critical account,used car,3552,unknown or none,4,3,"male, married or widowed",none,4,savings or life insurance,27,bank,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,12,critical account,other,697,unknown or none,2,4,"male, married or widowed",none,2,savings or life insurance,46,bank,rent,2,skilled,0 to 2,yes,no,bad,40 to 49
+no checking account,24,no credits or all paid,other,1442,unknown or none,4,4,"female not single, or male single",none,4,savings or life insurance,23,none,for free,2,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,27,delays before,retraining,5293,unknown or none,1,2,"male, married or widowed",none,4,car or other,50,none,rent,2,skilled,0 to 2,yes,no,bad,50 and over
+no checking account,21,paid duly so far,repairs,3414,unknown or none,2,2,"male, married or widowed",none,1,car or other,26,stores,rent,2,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,18,no credits or all paid,used car,2039,unknown or none,3,1,"female not single, or male single",none,4,unknown or none,20,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,24,critical account,retraining,3161,unknown or none,3,4,"male, married or widowed",none,2,car or other,31,bank,for free,1,skilled,0 to 2,yes,no,bad,30 to 39
+no checking account,12,no credits or all paid,vacation,902,unknown or none,4,4,"female, single",none,4,car or other,21,none,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,48,no credits or all paid,new car,10297,unknown or none,4,4,"male, married or widowed",none,4,real estate,39,none,own,3,skilled,3 or more,yes,no,bad,30 to 39
+below 0 DM,48,delays before,retraining,14421,unknown or none,3,2,"male, married or widowed",none,2,savings or life insurance,25,stores,rent,1,skilled,0 to 2,yes,no,bad,18 to 29
+below 0 DM,18,all paid at this bank,other,1056,unknown or none,5,3,"male, married or widowed",guarantor,3,unknown or none,30,none,rent,2,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,12,no credits or all paid,other,1274,unknown or none,2,3,"female not single, or male single",none,1,unknown or none,37,bank,rent,1,"unskilled, resident",0 to 2,no,no,bad,30 to 39
+below 0 DM,12,no credits or all paid,other,1223,unknown or none,5,1,"male, divorced or separated",none,1,unknown or none,46,none,for free,2,skilled,0 to 2,no,no,bad,40 to 49
+no checking account,12,no credits or all paid,other,1372,unknown or none,4,2,"male, divorced or separated",none,3,savings or life insurance,36,none,rent,1,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,16,all paid at this bank,other,2625,unknown or none,5,2,"male, married or widowed",guarantor,4,car or other,43,none,for free,1,skilled,0 to 2,yes,yes,bad,40 to 49
+no checking account,20,all paid at this bank,other,2235,unknown or none,3,4,"female, single",guarantor,2,car or other,33,bank,for free,2,skilled,0 to 2,no,yes,bad,30 to 39
+below 0 DM,9,no credits or all paid,used car,959,unknown or none,3,1,"female not single, or male single",none,2,savings or life insurance,29,bank,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,18,all paid at this bank,other,884,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,36,none,rent,1,skilled,3 or more,yes,no,bad,30 to 39
+below 0 DM,24,no credits or all paid,other,1246,unknown or none,2,4,"male, married or widowed",none,2,unknown or none,23,bank,rent,1,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+below 0 DM,36,paid duly so far,other,8086,below 100 DM,5,2,"male, married or widowed",none,4,savings or life insurance,42,stores,rent,4,manager or highly qualified,0 to 2,yes,no,bad,40 to 49
+200 DM or more,48,all paid at this bank,other,10127,100 to 500 DM,3,2,"male, married or widowed",none,2,real estate,44,none,own,1,skilled,0 to 2,no,no,bad,40 to 49
+below 0 DM,12,no credits or all paid,other,888,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,41,bank,rent,1,"unskilled, resident",3 or more,no,no,bad,40 to 49
+200 DM or more,12,no credits or all paid,repairs,719,unknown or none,5,4,"male, married or widowed",none,4,savings or life insurance,41,bank,rent,1,"unskilled, resident",3 or more,no,no,bad,40 to 49
+below 0 DM,36,no credits or all paid,other,12389,1000 DM or more,3,1,"male, married or widowed",none,4,real estate,37,bank,own,1,skilled,0 to 2,yes,no,bad,30 to 39
+no checking account,12,no credits or all paid,furniture,709,unknown or none,5,4,"male, married or widowed",none,4,unknown or none,57,none,rent,1,"unskilled, resident",0 to 2,no,no,bad,50 and over
+below 0 DM,15,critical account,other,6850,below 100 DM,1,1,"male, married or widowed",none,2,car or other,34,stores,rent,1,manager or highly qualified,3 or more,yes,no,bad,30 to 39
+200 DM or more,10,no credits or all paid,used car,2210,unknown or none,3,2,"male, married or widowed",none,2,unknown or none,25,none,for free,1,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+200 DM or more,30,critical account,new car,7485,1000 DM or more,1,4,"female not single, or male single",none,1,unknown or none,53,bank,rent,1,manager or highly qualified,0 to 2,yes,no,bad,50 and over
+no checking account,18,critical account,other,1442,unknown or none,4,4,"male, married or widowed",none,4,real estate,32,bank,own,2,"unskilled, resident",3 or more,no,no,bad,30 to 39
+200 DM or more,12,all paid at this bank,furniture,797,1000 DM or more,5,4,"female not single, or male single",none,3,car or other,33,none,rent,1,"unskilled, resident",3 or more,no,no,bad,30 to 39
+below 0 DM,45,all paid at this bank,furniture,4746,unknown or none,2,4,"male, married or widowed",none,2,car or other,24,bank,rent,2,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+0 to 200 DM,12,all paid at this bank,other,939,100 to 500 DM,4,4,"female, single",none,2,unknown or none,28,none,rent,3,skilled,0 to 2,yes,no,bad,18 to 29
+below 0 DM,21,no credits or all paid,retraining,1188,unknown or none,5,2,"female not single, or male single",none,4,car or other,39,none,rent,1,skilled,3 or more,no,no,bad,30 to 39
+200 DM or more,48,all paid at this bank,new car,11590,below 100 DM,3,2,"female not single, or male single",none,4,savings or life insurance,24,none,for free,2,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+0 to 200 DM,12,critical account,retraining,609,unknown or none,2,4,"female not single, or male single",none,1,unknown or none,26,bank,rent,1,"unskilled, non-resident",0 to 2,no,no,bad,18 to 29
+no checking account,18,all paid at this bank,appliances,1190,unknown or none,1,2,"female not single, or male single",none,4,real estate,55,none,own,3,"unskilled, non-resident",3 or more,no,no,bad,50 and over
+below 0 DM,21,no credits or all paid,retraining,2767,below 100 DM,5,4,"male, divorced or separated",none,2,savings or life insurance,61,none,for free,2,"unskilled, resident",0 to 2,no,no,bad,50 and over
+below 0 DM,30,no credits or all paid,used car,3441,below 100 DM,3,2,"female not single, or male single",co-applicant,4,savings or life insurance,21,bank,for free,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,30,delays before,retraining,4280,below 100 DM,3,4,"female not single, or male single",none,4,savings or life insurance,26,none,for free,2,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+below 0 DM,24,no credits or all paid,furniture,3092,below 100 DM,2,3,"female, single",none,2,savings or life insurance,22,none,for free,1,skilled,0 to 2,yes,no,bad,18 to 29
+200 DM or more,18,no credits or all paid,other,6761,1000 DM or more,3,2,"male, married or widowed",none,4,savings or life insurance,68,stores,for free,2,skilled,0 to 2,no,no,bad,50 and over
+below 0 DM,12,no credits or all paid,furniture,1331,unknown or none,2,2,"male, married or widowed",none,1,savings or life insurance,22,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+below 0 DM,54,delays before,retraining,15945,unknown or none,2,3,"male, married or widowed",none,4,real estate,58,none,for free,1,skilled,0 to 2,yes,no,bad,50 and over
+no checking account,24,no credits or all paid,used car,3234,unknown or none,2,4,"female not single, or male single",none,4,unknown or none,23,none,for free,1,"unskilled, resident",0 to 2,yes,no,bad,18 to 29
+below 0 DM,15,no credits or all paid,furniture,802,unknown or none,5,4,"male, married or widowed",none,3,savings or life insurance,37,none,rent,1,skilled,3 or more,no,no,bad,30 to 39
+below 0 DM,48,no credits or all paid,used car,9960,unknown or none,2,1,"female not single, or male single",none,2,savings or life insurance,26,bank,rent,1,skilled,0 to 2,yes,no,bad,18 to 29
+200 DM or more,24,paid duly so far,retraining,8648,unknown or none,2,2,"male, married or widowed",none,2,savings or life insurance,27,bank,rent,2,skilled,0 to 2,yes,no,bad,18 to 29
+no checking account,18,no credits or all paid,furniture,1345,unknown or none,3,4,"female, single",none,3,unknown or none,26,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,45,no credits or all paid,furniture,1845,unknown or none,3,4,"male, married or widowed",none,4,real estate,23,none,own,1,skilled,0 to 2,yes,no,bad,18 to 29
+no checking account,21,critical account,other,1647,1000 DM or more,3,4,"male, married or widowed",none,2,car or other,40,bank,rent,2,"unskilled, resident",3 or more,no,no,bad,40 to 49
+200 DM or more,48,no credits or all paid,retraining,4844,unknown or none,1,3,"male, married or widowed",none,2,savings or life insurance,33,none,for free,1,manager or highly qualified,0 to 2,yes,no,bad,30 to 39
+below 0 DM,27,delays before,retraining,8318,unknown or none,5,2,"female not single, or male single",none,4,real estate,42,stores,own,2,manager or highly qualified,0 to 2,yes,no,bad,40 to 49
+0 to 200 DM,18,no credits or all paid,furniture,2100,unknown or none,3,4,"male, married or widowed",co-applicant,2,unknown or none,37,none,rent,1,skilled,0 to 2,no,no,bad,30 to 39
+no checking account,45,delays before,retraining,11816,unknown or none,5,2,"male, married or widowed",none,4,savings or life insurance,29,none,for free,2,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,6,no credits or all paid,repairs,448,unknown or none,2,4,"female not single, or male single",none,4,car or other,23,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,30,no credits or all paid,appliances,11998,unknown or none,2,1,"male, divorced or separated",none,1,real estate,34,bank,rent,1,"unskilled, resident",0 to 2,yes,no,bad,30 to 39
+below 0 DM,48,delays before,business,18424,unknown or none,3,1,"female not single, or male single",none,2,car or other,32,bank,rent,1,manager or highly qualified,0 to 2,yes,yes,bad,30 to 39
+no checking account,6,no credits or all paid,other,14896,unknown or none,5,1,"male, married or widowed",none,4,real estate,68,bank,rent,1,manager or highly qualified,0 to 2,yes,no,bad,50 and over
+below 0 DM,12,no credits or all paid,used car,2762,1000 DM or more,5,1,"female not single, or male single",none,2,car or other,25,none,rent,1,skilled,0 to 2,yes,no,bad,18 to 29
+no checking account,12,no credits or all paid,new car,3386,unknown or none,5,3,"male, married or widowed",none,4,real estate,35,none,own,1,skilled,0 to 2,yes,no,bad,30 to 39
+below 0 DM,24,no credits or all paid,furniture,2039,unknown or none,2,1,"female, single",none,1,car or other,22,none,rent,1,skilled,0 to 2,yes,no,bad,18 to 29
+200 DM or more,18,paid duly so far,retraining,2169,unknown or none,3,4,"female, single",none,2,savings or life insurance,28,none,rent,1,skilled,0 to 2,yes,no,bad,18 to 29
+below 0 DM,48,all paid at this bank,used car,5096,unknown or none,3,2,"female not single, or male single",none,3,savings or life insurance,30,none,rent,1,manager or highly qualified,0 to 2,yes,no,bad,30 to 39
+no checking account,18,no credits or all paid,furniture,1882,unknown or none,3,4,"female not single, or male single",none,4,savings or life insurance,25,bank,for free,2,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,48,no credits or all paid,furniture,6999,unknown or none,4,1,"female, single",guarantor,1,unknown or none,34,none,rent,2,skilled,0 to 2,yes,no,bad,30 to 39
+200 DM or more,12,all paid at this bank,retraining,2292,unknown or none,1,4,"male, married or widowed",none,2,savings or life insurance,42,stores,rent,2,manager or highly qualified,0 to 2,yes,no,bad,40 to 49
+no checking account,14,no credits or all paid,other,8978,unknown or none,5,1,"male, divorced or separated",none,4,car or other,45,none,rent,1,manager or highly qualified,0 to 2,yes,yes,bad,40 to 49
+no checking account,12,no credits or all paid,furniture,674,below 100 DM,4,4,"female, single",none,1,car or other,20,none,rent,1,skilled,0 to 2,no,no,bad,18 to 29
+no checking account,18,no credits or all paid,other,976,unknown or none,2,1,"female not single, or male single",none,2,savings or life insurance,23,none,rent,1,"unskilled, resident",0 to 2,no,no,bad,18 to 29
+below 0 DM,24,no credits or all paid,other,2718,unknown or none,3,3,"female not single, or male single",none,4,car or other,20,none,for free,1,"unskilled, resident",0 to 2,yes,no,bad,18 to 29
+no checking account,18,no credits or all paid,repairs,750,unknown or none,1,4,"female not single, or male single",none,1,unknown or none,27,none,rent,1,"unskilled, non-resident",0 to 2,no,no,bad,18 to 29
+below 0 DM,24,no credits or all paid,new car,12579,unknown or none,5,4,"female not single, or male single",none,2,real estate,44,none,own,1,manager or highly qualified,0 to 2,yes,no,bad,40 to 49
+no checking account,18,no credits or all paid,new car,7511,1000 DM or more,5,1,"male, married or widowed",none,4,car or other,51,none,own,1,skilled,3 or more,yes,no,bad,50 and over
+no checking account,18,all paid at this bank,other,3966,unknown or none,5,1,"female not single, or male single",none,4,unknown or none,33,bank,for free,3,skilled,0 to 2,yes,no,bad,30 to 39
+no checking account,12,delays before,furniture,6199,unknown or none,3,4,"male, married or widowed",none,2,car or other,28,none,for free,2,skilled,0 to 2,yes,no,bad,18 to 29
+no checking account,24,no credits or all paid,furniture,1987,unknown or none,3,2,"male, married or widowed",none,4,unknown or none,21,none,for free,1,"unskilled, resident",3 or more,no,no,bad,18 to 29
+no checking account,24,no credits or all paid,other,2303,unknown or none,5,4,"male, married or widowed",co-applicant,1,unknown or none,45,none,rent,1,skilled,0 to 2,no,no,bad,40 to 49
+200 DM or more,21,all paid at this bank,other,12680,1000 DM or more,5,4,"male, married or widowed",none,4,real estate,30,none,own,1,manager or highly qualified,0 to 2,yes,no,bad,30 to 39
+below 0 DM,12,no credits or all paid,furniture,6468,1000 DM or more,1,2,"male, married or widowed",none,1,real estate,52,none,rent,1,manager or highly qualified,0 to 2,yes,no,bad,50 and over
+no checking account,30,no credits or all paid,used car,6350,1000 DM or more,5,4,"male, married or widowed",none,4,car or other,31,none,rent,1,skilled,0 to 2,no,no,bad,30 to 39

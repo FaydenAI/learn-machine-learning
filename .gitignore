@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Keys stay on your own computer. `.env.example` shows their names.
+.env
+.env.*
+!.env.example
+
+# What a run writes
+artifacts/
+outputs/
+.DS_Store

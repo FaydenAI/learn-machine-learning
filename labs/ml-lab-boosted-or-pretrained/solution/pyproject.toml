@@ -1,0 +1,25 @@
+[project]
+name = "boosted-or-pretrained"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=3.0",
+    "scikit-learn>=1.8",
+    "tabicl>=2.2",
+    "torch>=2.15",
+]
+
+[dependency-groups]
+dev = ["pytest>=9.2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+# On Linux, PyPI's torch brings several GB of GPU libraries. This lab needs only the CPU build.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

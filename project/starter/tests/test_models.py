@@ -37,6 +37,22 @@ def test_prep_takes_a_word_it_never_saw(table):
     assert not words.any()
 
 
+def test_prep_fills_an_empty_number_and_flags_it(table):
+    X, y, _ = data.load(table.csv, table)
+    X.loc[X.index[:10], "credit_limit"] = np.nan
+    prep = make_prep().fit(X)
+    prepared = pd.DataFrame(prep.transform(X), columns=prep.get_feature_names_out())
+    assert not prepared.isna().any().any()
+    assert prepared["missingindicator_credit_limit"].sum() == 10
+
+
+def test_prep_takes_an_empty_cell_behind_a_model(table):
+    X, y, _ = data.load(table.csv, table)
+    X.loc[X.index[:10], "credit_limit"] = np.nan
+    X.loc[X.index[10:20], "education"] = np.nan
+    make_pipeline(make_prep(), LogisticRegression(max_iter=1000)).fit(X, y)
+
+
 def test_prep_works_behind_every_candidate(table):
     X, y, _ = data.load(table.csv, table)
     for name, model in candidates().items():

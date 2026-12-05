@@ -2,6 +2,7 @@ import pandas as pd
 from sklearn.compose import make_column_selector, make_column_transformer
 from sklearn.ensemble import HistGradientBoostingClassifier, RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
+from sklearn.impute import SimpleImputer
 from sklearn.model_selection import StratifiedKFold, cross_val_score
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
@@ -10,10 +11,13 @@ from config import SEED
 
 
 def make_prep():
-    """Every column of words becomes one column per word, and every number goes on one ruler."""
+    """Every column of words becomes one column per word, and every number is filled where empty and goes on one ruler."""
+    # The ruler steps over an empty cell, so it goes first and the flag stays 0 or 1. The flag tells the model
+    # which numbers were filled in with the column's middle.
+    numbers = make_pipeline(StandardScaler(), SimpleImputer(strategy="median", add_indicator=True))
     return make_column_transformer(
         (OneHotEncoder(handle_unknown="ignore", sparse_output=False), make_column_selector(dtype_exclude="number")),
-        remainder=StandardScaler(),
+        remainder=numbers,
         verbose_feature_names_out=False,
     )
 

@@ -2,6 +2,7 @@ import pandas as pd
 from sklearn.compose import make_column_selector, make_column_transformer
 from sklearn.ensemble import HistGradientBoostingClassifier, RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
+from sklearn.impute import SimpleImputer
 from sklearn.model_selection import StratifiedKFold, cross_val_score
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
@@ -10,8 +11,8 @@ from config import SEED
 
 
 def make_prep():
-    """Every column of words becomes one column per word, and every number goes on one ruler."""
-    # TODO(step 2.1): one-hot for the columns of words, one ruler for the rest, and the columns' own names kept
+    """Every column of words becomes one column per word, and every number is filled where empty and goes on one ruler."""
+    # TODO(step 2.1): one-hot for the columns of words; the rest filled where empty, flagged, and on one ruler; the columns' own names kept
     raise NotImplementedError("step 2.1")
 
 

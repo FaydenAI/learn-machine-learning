@@ -39,8 +39,8 @@ CLIENTS = Table(
     groups=("sex", "age_band"),
 )
 
-# TODO(step 4.1): describe a table of your own, as a Table like CLIENTS
-# TODO(step 4.2): give it a rule by hand, and what each mistake costs
+# TODO(step 4.2): describe a table of your own, as a Table like CLIENTS
+# TODO(step 4.3): give it a rule by hand, and what each mistake costs
 MY_TABLE = None
 
 TABLES = {table.name: table for table in (CLIENTS, MY_TABLE) if table is not None}

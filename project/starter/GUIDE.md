@@ -20,7 +20,7 @@ uv run pytest
 missed October's payment: 22.1%
 FAILED tests/test_baselines.py::test_rule_says_yes_where_it_holds - NotImplem...
 ...
-27 failed, 1 passed, 3 errors in 2.09s
+34 failed, 1 passed, 3 errors in 1.80s
 ```
 
 Open `data/clients.csv`. `late_sep` back to `late_apr` say how many months late each month's payment was, from September back to April: 0 or less means it was not late. `default` is the label, 1 for a client who missed October's payment.
@@ -96,7 +96,7 @@ Now the models. Three of the course's models race on the same five folds of the 
 
 ### Step 2.1: One preparation for every model
 
-Hand the raw inputs to `LogisticRegression`, and it stops: "could not convert string to float: 'graduate school'". Finish `make_prep`: one column for each word, and one ruler for every number, in one column transformer. `make_column_selector(dtype_exclude="number")` finds the columns of words in any table. A word the training pile never had must become zeros, never an error. Pass `verbose_feature_names_out=False` too, so the columns keep their own names, such as `late_sep`, which the card reads.
+Hand the raw inputs to `LogisticRegression`, and it stops: "could not convert string to float: 'graduate school'". Finish `make_prep`: one column for each word, and one ruler for every number, in one column transformer. `make_column_selector(dtype_exclude="number")` finds the columns of words in any table. A word the training pile never had must become zeros, never an error. The clients have no empty cells, but the table you bring in part 4 may, and an empty number stops logistic regression again: "Input X contains NaN". Fill it with its column's middle and flag it, as the lesson on preparing features did. Pass `verbose_feature_names_out=False` too, so the columns keep their own names, such as `late_sep`, which the card reads.
 
 Build: `models.py`
 
@@ -105,7 +105,7 @@ Test: `uv run pytest tests/test_models.py -k prep`
 <details>
 <summary>Hint</summary>
 
-`OneHotEncoder(handle_unknown="ignore", sparse_output=False)` makes an unseen word zeros and gives plain numbers, which SHAP needs in part 3. `remainder=StandardScaler()` puts every other column on one ruler.
+`OneHotEncoder(handle_unknown="ignore", sparse_output=False)` makes an unseen word zeros, an empty word a column of its own, and gives plain numbers, which SHAP needs in part 3. `remainder=` takes a pipeline for every other column: `make_pipeline(StandardScaler(), SimpleImputer(strategy="median", add_indicator=True))`. The ruler steps over an empty cell, so it goes first and the flag stays 0 or 1.
 
 </details>
 
@@ -264,11 +264,32 @@ When this part runs: On the test pile, what does the model's line cost a client?
 
 ## Part 4: A table of your own
 
-This part is yours. Find a table with a column that says yes or no, describe it in `config.py`, and run the whole build on it. There is no starter code. `solution/` does it once, on 1,000 credits of a bank in southern Germany from the 1970s.
+This part is yours. Find a table with a column that says yes or no, look at it before anything learns from it, describe it in `config.py`, and run the whole build on it. Only `look.py` has a frame to fill in. `solution/` does it once, on 1,000 credits of a bank in southern Germany from the 1970s.
 
-### Step 4.1: Your table
+### Step 4.1: Look before you train
 
-Find a table of 200 rows or more with one column that says yes or no: your own records, or a public table whose licence lets you use it. Save it as a CSV in the starter's folder. Describe it as `MY_TABLE` in `config.py`, a `Table` like `CLIENTS`: its name, its file, one line on what it is, its label and the answer that counts as yes. Its rule and its costs come in the next step. Keep out any column that only names a row, any the model must not use, and any it would not have on the day it predicts. Name the columns the card should check by group.
+Find a table of 200 rows or more with a column that says yes or no, your own or one whose licence lets you use it. Save it here as a CSV. It may open with no error and still not be ready. Finish `first_look`: the shape, the types, each number's smallest and largest, each other column's words, the empty cells, the copies and the label. Finish `check`: an assert for each way it is not ready, the reason as its message. Run it:
+
+```bash
+uv run python look.py my_table.csv --label <its label>
+```
+
+Mend the CSV, never the model: drop the copies, write each word one way, and empty a value that can't be true, since `make_prep` fills and flags it. Keep what is rare but true.
+
+Build: `look.py`
+
+Test: `uv run pytest tests/test_look.py`
+
+<details>
+<summary>Hint</summary>
+
+`check` stops on a file read as one column, on rows that repeat, and on a label that is empty or not two answers. `select_dtypes("number").agg(["min", "max"])` gives the ranges and `value_counts(dropna=False)` a column's words and gaps. The reason follows a comma: `assert not rows.duplicated().any(), "rows that repeat"`.
+
+</details>
+
+### Step 4.2: Your table
+
+Describe your table as `MY_TABLE` in `config.py`, a `Table` like `CLIENTS`: its name, its file, one line on what it is, its label and the answer that counts as yes. Its rule and its costs come in the next step. Keep out any column that only names a row, any the model must not use, and any it would not have on the day it predicts. Name the columns the card should check by group.
 
 Build: `config.py`
 
@@ -281,7 +302,7 @@ Ask of every column what the lesson on leakage asked: on the day the model predi
 
 </details>
 
-### Step 4.2: Your rule and your costs
+### Step 4.3: Your rule and your costs
 
 Give `MY_TABLE` its rule by hand: the one line a person would try first, written as `X.eval` reads it. Then what each mistake costs on your table, a missed yes and a needless pick. Say why in a comment beside them: they are a choice, and the card prints them.
 
@@ -296,7 +317,7 @@ A word goes in quotes inside the rule, `"status == 'below 0 DM'"`. A rule picks 
 
 </details>
 
-### Step 4.3: The build on your table
+### Step 4.4: The build on your table
 
 Run the three scripts with your table's name in place of `mine`, then read its card beside the clients'.
 
